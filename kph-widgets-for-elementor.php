@@ -2,7 +2,7 @@
 /**
  * Plugin Name: KPH Widgets for Elementor
  * Description: Supercharge Elementor with 99 lightweight widgets and a Theme Builder for custom headers, footers, and archives.
- * Version: 1.1.0
+ * Version: 1.1.1
  * Author: Kanha Jatthap
  * Author URI: https://github.com/kanhajatthap
  * Requires at least: 6.5
@@ -24,11 +24,11 @@ if ( ! defined( 'ABSPATH' ) ) {
  * for custom headers, footers, and archives.
  *
  * @package KPH_Widgets_for_Elementor
- * @version 1.1.0
+ * @version 1.1.1
  */
 define( 'ELEMENTSKEY_PATH', plugin_dir_path( __FILE__ ) );
 define( 'ELEMENTSKEY_URL', plugin_dir_url( __FILE__ ) );
-define( 'ELEMENTSKEY_VERSION', '1.1.0' );
+define( 'ELEMENTSKEY_VERSION', '1.1.1' );
 
 /**
  * PSR-4 autoloader for ElementsKey classes.

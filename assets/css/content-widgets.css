@@ -1223,8 +1223,11 @@ body.elementskey-lightbox-open {
     right: -52px;
 }
 
-.elementskey-swiper-pagination {
+.swiper-pagination.elementskey-swiper-pagination {
     position: static;
+}
+
+.elementskey-swiper-pagination {
     margin-top: 18px;
 }
 
