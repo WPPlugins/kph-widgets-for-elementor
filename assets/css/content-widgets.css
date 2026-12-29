@@ -1,0 +1,4722 @@
+/* ==========================================================================
+   ElementKey Lite content widgets
+   Loop Grid | Loop Carousel | Off-Canvas | Posts | Portfolio
+   ========================================================================== */
+
+/* ==========================================================================
+   Batch 2: Video | Button | Star Rating | Divider | Google Maps
+   ========================================================================== */
+
+/* ---------- Video ---------- */
+.elementskey-video-widget {
+    display: block;
+}
+
+.elementskey-video-wrapper {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background: #000;
+    line-height: 0;
+}
+
+.elementskey-video-wrapper iframe,
+.elementskey-video-wrapper video {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+.elementskey-video-wrapper.elementskey-video-ratio-16-9 {
+    aspect-ratio: 16 / 9;
+}
+
+.elementskey-video-wrapper.elementskey-video-ratio-4-3 {
+    aspect-ratio: 4 / 3;
+}
+
+.elementskey-video-wrapper.elementskey-video-ratio-3-2 {
+    aspect-ratio: 3 / 2;
+}
+
+.elementskey-video-wrapper.elementskey-video-ratio-custom {
+    aspect-ratio: 4 / 3;
+}
+
+/* ---------- Button ---------- */
+.elementskey-button-wrap {
+    display: block;
+}
+
+.elementskey-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-decoration: none;
+    border: 0;
+    border-radius: 6px;
+    padding: 12px 28px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.elementskey-button:hover {
+    text-decoration: none;
+}
+
+.elementskey-button.elementskey-button-size-sm {
+    padding: 8px 18px;
+    font-size: 13px;
+}
+
+.elementskey-button.elementskey-button-size-md {
+    padding: 12px 28px;
+    font-size: 15px;
+}
+
+.elementskey-button.elementskey-button-size-lg {
+    padding: 16px 38px;
+    font-size: 17px;
+}
+
+.elementskey-button.elementskey-button-full {
+    width: 100%;
+}
+
+.elementskey-button.elementskey-button-hover-grow:hover {
+    transform: scale(1.05);
+}
+
+.elementskey-button.elementskey-button-hover-fade {
+    opacity: 0.85;
+}
+
+.elementskey-button.elementskey-button-hover-fade:hover {
+    opacity: 1;
+}
+
+.elementskey-button .elementskey-button-icon {
+    display: inline-flex;
+    align-items: center;
+    line-height: 0;
+}
+
+.elementskey-button-icon svg,
+.elementskey-tab-icon svg,
+.elementskey-flip-icon svg,
+.elementskey-off-canvas-trigger-icon svg,
+.elementskey-bio-link-icon svg,
+.elementskey-search-btn svg {
+    width: 1em;
+    height: 1em;
+    fill: currentColor;
+}
+
+/* ---------- Star Rating ---------- */
+.elementskey-star-rating {
+    font-size: 0;
+}
+
+.elementskey-star-rating .elementskey-star-rating-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.elementskey-star-rating .elementskey-star-icons {
+    display: inline-flex;
+    align-items: center;
+    line-height: 1;
+}
+
+.elementskey-star-rating .elementskey-star-icons .elementskey-star {
+    display: inline-block;
+    font-size: 18px;
+    line-height: 1;
+    margin-right: 4px;
+}
+
+.elementskey-star-rating .elementskey-star-icons .elementskey-star:last-child {
+    margin-right: 0;
+}
+
+.elementskey-star-rating .elementskey-star-filled {
+}
+
+.elementskey-star-rating .elementskey-star-empty {
+}
+
+.elementskey-star-rating .elementskey-star-half {
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+}
+
+.elementskey-star-rating .elementskey-star-half-bg {
+    display: inline-block;
+    font-size: inherit;
+    line-height: 1;
+}
+
+.elementskey-star-rating .elementskey-star-half-fill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    overflow: hidden;
+    font-size: inherit;
+    line-height: 1;
+}
+
+.elementskey-rating-number,
+.elementskey-rating-label {
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+/* ---------- Divider ---------- */
+.elementskey-divider-wrap {
+    display: block;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.elementskey-divider {
+    width: 100%;
+    border: 0;
+    border-top-width: 1px;
+    border-top-style: solid;
+}
+
+.elementskey-divider.elementskey-divider-style-dashed {
+    border-top-style: dashed;
+}
+
+.elementskey-divider.elementskey-divider-style-dotted {
+    border-top-style: dotted;
+}
+
+.elementskey-divider.elementskey-divider-style-double {
+    border-top-width: 3px;
+    border-top-style: double;
+}
+
+/* ---------- Google Maps ---------- */
+.elementskey-map-wrap {
+    display: block;
+}
+
+.elementskey-map-embed {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.elementskey-map-embed iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+    border: 0;
+    display: block;
+}
+
+/* ==========================================================================
+   Batch 3: Icon | Icon Box | Image Box | Basic Gallery | Image Carousel
+   ========================================================================== */
+
+/* ---------- Icon ---------- */
+.elementskey-icon-wrap {
+    text-align: center;
+}
+
+.elementskey-icon-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background: transparent;
+    text-decoration: none;
+    transition: color 0.3s ease, background-color 0.3s ease, transform 0.3s ease;
+}
+
+a.elementskey-icon-box:hover {
+}
+
+.elementskey-icon-box i,
+.elementskey-icon-box svg {
+    font-size: 34px;
+    width: 1em;
+    height: 1em;
+    line-height: 1;
+    fill: currentColor;
+}
+
+/* ---------- Icon Box ---------- */
+.elementskey-icon-box-widget {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 30px 24px;
+    border-radius: 10px;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.elementskey-icon-box-widget:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transform: translateY(-3px);
+}
+
+.elementskey-icon-box-widget.elementskey-icon-box-pos-left {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+    gap: 20px;
+}
+
+.elementskey-icon-box-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 18px;
+    border-radius: 50%;
+}
+
+.elementskey-icon-box-pos-left .elementskey-icon-box-icon {
+    margin-bottom: 0;
+}
+
+.elementskey-icon-box-icon i,
+.elementskey-icon-box-icon svg {
+    font-size: 30px;
+    width: 1em;
+    height: 1em;
+    line-height: 1;
+    fill: currentColor;
+}
+
+.elementskey-icon-box-content {
+    flex: 1;
+}
+
+.elementskey-icon-box-title {
+    margin: 0 0 10px;
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+.elementskey-icon-box-desc {
+    margin: 0 0 14px;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.elementskey-icon-box-link {
+    display: inline-flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.elementskey-icon-box-link:hover {
+    text-decoration: none;
+}
+
+/* ---------- Image Box ---------- */
+.elementskey-image-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.elementskey-image-box:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transform: translateY(-3px);
+}
+
+.elementskey-image-box-figure {
+    margin: 0 0 16px;
+    line-height: 0;
+    width: 100%;
+}
+
+.elementskey-image-box-figure img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+.elementskey-image-box-body {
+    width: 100%;
+}
+
+.elementskey-image-box-title {
+    margin: 20px 0 10px;
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+.elementskey-image-box-desc {
+    margin: 0 0 14px;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.elementskey-image-box-link {
+    display: inline-flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.elementskey-image-box-link:hover {
+    text-decoration: none;
+}
+
+/* ---------- Basic Gallery ---------- */
+.elementskey-gallery-grid {
+    --elementskey-gallery-cols: 3;
+    --elementskey-gallery-row-height: 220px;
+    display: grid;
+    grid-template-columns: repeat(var(--elementskey-gallery-cols), minmax(0, 1fr));
+    gap: 12px;
+}
+
+.elementskey-gallery-columns-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.elementskey-gallery-columns-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.elementskey-gallery-columns-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.elementskey-gallery-columns-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.elementskey-gallery-columns-5 {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.elementskey-gallery-columns-6 {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+@media (max-width: 1024px) {
+    .elementskey-gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .elementskey-gallery-columns-1,
+    .elementskey-gallery-columns-2,
+    .elementskey-gallery-columns-3,
+    .elementskey-gallery-columns-4,
+    .elementskey-gallery-columns-5,
+    .elementskey-gallery-columns-6 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .elementskey-gallery-grid,
+    .elementskey-gallery-columns-1,
+    .elementskey-gallery-columns-2,
+    .elementskey-gallery-columns-3,
+    .elementskey-gallery-columns-4,
+    .elementskey-gallery-columns-5,
+    .elementskey-gallery-columns-6 {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+}
+
+.elementskey-gallery-item {
+    position: relative;
+    margin: 0;
+    line-height: 0;
+}
+
+.elementskey-gallery-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.elementskey-gallery-item a,
+.elementskey-gallery-link {
+    display: block;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.elementskey-gallery-item a,
+a.elementskey-gallery-link {
+    position: relative;
+}
+
+.elementskey-gallery-item a:hover img {
+    transform: scale(1.05);
+}
+
+.elementskey-gallery-caption {
+    margin-top: 8px;
+    line-height: 1.4;
+    font-size: 13px;
+    text-align: center;
+}
+
+.elementskey-gallery-caption .elementskey-gallery-title {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.3;
+    margin-bottom: 2px;
+}
+
+.elementskey-gallery-caption-text {
+    display: block;
+}
+
+.elementskey-gallery-caption:empty {
+    display: none;
+}
+
+.elementskey-gallery-filter-btn {
+    appearance: none;
+    border: 0;
+    margin: 0;
+    cursor: pointer;
+    font: inherit;
+    line-height: 1.4;
+    padding: 8px 18px;
+    border-radius: 30px;
+    background-color: #f3f4f6;
+    color: #555555;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.elementskey-gallery-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.elementskey-gallery-item.is-filtered-out {
+    display: none !important;
+}
+
+.elementskey-gallery-grid.is-layout-masonry.is-masonry-ready {
+    display: block;
+    position: relative;
+}
+
+.elementskey-gallery-grid.is-layout-masonry.is-masonry-ready .elementskey-gallery-item {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 0;
+    line-height: 0;
+}
+
+.elementskey-gallery-grid.is-layout-masonry .elementskey-gallery-item img {
+    height: auto;
+}
+
+.elementskey-gallery-grid.is-layout-justified.is-justified-ready {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.elementskey-gallery-grid.is-layout-justified.is-justified-ready .elementskey-gallery-item {
+    flex: 0 0 auto;
+    margin: 0;
+}
+
+.elementskey-gallery-grid.is-layout-justified .elementskey-gallery-item img {
+    width: 100%;
+    height: auto;
+}
+
+.elementskey-gallery-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 16px;
+    background-color: rgba(15, 23, 42, 0.55);
+    color: #ffffff;
+    text-align: left;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.elementskey-gallery-item:hover .elementskey-gallery-overlay,
+.elementskey-gallery-item:focus-within .elementskey-gallery-overlay {
+    opacity: 1;
+}
+
+.elementskey-gallery-overlay-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    color: #ffffff;
+}
+
+.elementskey-gallery-overlay-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 100%;
+}
+
+.elementskey-gallery-overlay-title {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #ffffff;
+}
+
+.elementskey-gallery-overlay-caption {
+    display: block;
+    font-size: 13px;
+    line-height: 1.4;
+    color: #e5e7eb;
+}
+
+.elementskey-gallery-lightbox-link.has-overlay::after {
+    display: none;
+}
+
+@media (hover: none) {
+    .elementskey-gallery-item .elementskey-gallery-overlay {
+        opacity: 1;
+    }
+}
+
+/* ---------- Basic Gallery Lightbox ---------- */
+.elementskey-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(9, 11, 20, 0.92);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0s linear 0.3s;
+}
+
+.elementskey-lightbox.is-open {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.3s ease, visibility 0s linear 0s;
+}
+
+.elementskey-lightbox-img {
+    max-width: 90vw;
+    max-height: 82vh;
+    border-radius: 8px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    transform: scale(0.96);
+    transition: transform 0.3s ease;
+}
+
+.elementskey-lightbox.is-open .elementskey-lightbox-img {
+    transform: scale(1);
+}
+
+.elementskey-lightbox-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+}
+
+.elementskey-lightbox-info {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    max-width: 80%;
+    text-align: center;
+}
+
+.elementskey-lightbox-info span:empty {
+    display: none;
+}
+
+.elementskey-lightbox-title {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.elementskey-lightbox-caption {
+    position: static;
+    transform: none;
+    max-width: 100%;
+    padding: 0;
+    background: transparent;
+    color: #e5e7eb;
+    font-size: 15px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.elementskey-lightbox-counter {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 12px;
+    letter-spacing: 0.05em;
+}
+
+body.elementskey-lightbox-open {
+    overflow: hidden;
+}
+
+.elementskey-lightbox-btn {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.12);
+    border: 0;
+    color: #fff;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 22px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.elementskey-lightbox-btn:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: scale(1.08);
+}
+
+.elementskey-lightbox-close {
+    top: 20px;
+    right: 20px;
+}
+
+.elementskey-lightbox-prev {
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.elementskey-lightbox-prev:hover {
+    transform: translateY(-50%) scale(1.08);
+}
+
+.elementskey-lightbox-next {
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.elementskey-lightbox-next:hover {
+    transform: translateY(-50%) scale(1.08);
+}
+
+.elementskey-gallery-lightbox-link {
+    display: block;
+    overflow: hidden;
+    border-radius: 8px;
+    cursor: zoom-in;
+    position: relative;
+}
+
+.elementskey-gallery-lightbox-link::after {
+    content: '\f00e';
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(15, 23, 42, 0.45);
+    color: #fff;
+    font-size: 26px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.elementskey-gallery-lightbox-link:hover::after {
+    opacity: 1;
+}
+
+/* ---------- Shortcode demo (elementskey_demo_cta) ---------- */
+.elementskey-demo-cta {
+    background: linear-gradient(135deg, #f8faff, #eef1ff);
+    border: 1px dashed #4361ee;
+    border-radius: 14px;
+    padding: 28px;
+    text-align: center;
+}
+
+.elementskey-demo-cta-icon {
+    font-size: 34px;
+    margin-bottom: 6px;
+}
+
+.elementskey-demo-cta-title {
+    margin: 0 0 8px;
+    font-size: 22px;
+    color: #1f2937;
+}
+
+.elementskey-demo-cta-text {
+    color: #4b5563;
+    margin: 0 0 16px;
+}
+
+.elementskey-demo-cta-btn {
+    display: inline-block;
+    background: #4361ee;
+    color: #fff;
+    padding: 10px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.25s ease;
+}
+
+.elementskey-demo-cta-btn:hover {
+    background: #3551d3;
+    color: #fff;
+}
+
+/* ---------- Image Carousel ---------- */
+.elementskey-image-carousel-slide {
+    position: relative;
+    overflow: hidden;
+    background: #f5f5f5;
+}
+
+.elementskey-image-carousel-slide img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.elementskey-image-carousel-slide a {
+    display: block;
+}
+
+.elementskey-image-carousel-slide a:hover img {
+    transform: scale(1.05);
+}
+
+.elementskey-image-carousel-caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 10px 14px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+    font-size: 14px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.elementskey-image-carousel-widget .elementskey-swiper-button-prev,
+.elementskey-image-carousel-widget .elementskey-swiper-button-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.elementskey-image-carousel-widget .elementskey-swiper-button-prev {
+    left: 12px;
+}
+
+.elementskey-image-carousel-widget .elementskey-swiper-button-next {
+    right: 12px;
+}
+
+.elementskey-image-carousel-widget .elementskey-swiper-button-prev:hover,
+.elementskey-image-carousel-widget .elementskey-swiper-button-next:hover {
+}
+
+.elementskey-image-carousel-widget .swiper-pagination-bullet {
+    opacity: 1;
+}
+
+.elementskey-image-carousel-widget .swiper-pagination-bullet-active {
+}
+
+/* ---------- Carousel pagination fix: dots sit below the slider, arrows stay centered ---------- */
+.elementskey-media-carousel-widget .swiper-pagination,
+.elementskey-slides-widget .swiper-pagination {
+    position: static;
+    margin-top: 18px;
+}
+
+/* ---------- Shared card basics ---------- */
+.elementskey-loop-grid,
+.elementskey-posts-grid,
+.elementskey-portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.elementskey-loop-grid > .elementskey-loop-alternate {
+    grid-column: span min(var(--elementskey-loop-alternate-span, 1), var(--elementskey-loop-cols, 3));
+    min-width: 0;
+}
+
+.elementskey-archive-grid {
+    display: grid;
+    gap: 24px;
+}
+
+.elementskey-archive-grid,
+.elementskey-posts-grid,
+.elementskey-portfolio-grid {
+    grid-template-columns: repeat(var(--elementskey-cols, 3), minmax(0, 1fr));
+}
+
+@media (max-width: 1024px) {
+    .elementskey-posts-grid,
+    .elementskey-portfolio-grid {
+        grid-template-columns: repeat(var(--elementskey-cols-tablet, 2), minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .elementskey-archive-grid,
+    .elementskey-posts-grid,
+    .elementskey-portfolio-grid {
+        grid-template-columns: repeat(var(--elementskey-cols-mobile, 1), minmax(0, 1fr));
+    }
+}
+
+.elementskey-posts-grid .elementskey-post-card,
+.elementskey-loop-grid .elementskey-loop-card,
+.elementskey-portfolio-grid .elementskey-portfolio-card,
+.elementskey-loop-carousel-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 8px;
+    height: 100%;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.elementskey-posts-grid .elementskey-post-card:hover,
+.elementskey-loop-grid .elementskey-loop-card:hover,
+.elementskey-portfolio-grid .elementskey-portfolio-card:hover,
+.elementskey-loop-carousel-card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    transform: translateY(-3px);
+}
+
+.elementskey-archive-thumb,
+.elementskey-loop-thumb,
+.elementskey-post-thumb,
+.elementskey-portfolio-thumb,
+.elementskey-loop-carousel-thumb {
+    display: block;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.elementskey-archive-thumb img,
+.elementskey-loop-thumb img,
+.elementskey-post-thumb img,
+.elementskey-portfolio-thumb img,
+.elementskey-loop-carousel-thumb img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.elementskey-loop-thumb:hover img,
+.elementskey-post-thumb:hover img,
+.elementskey-portfolio-thumb:hover img,
+.elementskey-loop-carousel-thumb:hover img {
+    transform: scale(1.05);
+}
+
+.elementskey-archive-body,
+.elementskey-loop-body,
+.elementskey-post-body,
+.elementskey-portfolio-body,
+.elementskey-loop-carousel-body {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.elementskey-loop-meta,
+.elementskey-post-meta,
+.elementskey-loop-carousel-meta {
+    font-size: 12px;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    color: #8a8a8a;
+    margin-bottom: 8px;
+}
+
+.elementskey-loop-title,
+.elementskey-post-title,
+.elementskey-portfolio-title,
+.elementskey-loop-carousel-title {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.35;
+    margin: 0 0 10px;
+}
+
+.elementskey-loop-title a,
+.elementskey-post-title a,
+.elementskey-portfolio-title a,
+.elementskey-loop-carousel-title a {
+    text-decoration: none;
+}
+
+.elementskey-loop-title a:hover,
+.elementskey-post-title a:hover,
+.elementskey-portfolio-title a:hover,
+.elementskey-loop-carousel-title a:hover {
+}
+
+.elementskey-loop-excerpt,
+.elementskey-post-excerpt,
+.elementskey-portfolio-excerpt,
+.elementskey-loop-carousel-excerpt {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 14px;
+    flex: 1;
+}
+
+.elementskey-loop-more,
+.elementskey-post-more {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.elementskey-loop-more:hover,
+.elementskey-post-more:hover {
+}
+
+.elementskey-loop-grid-empty {
+    padding: 24px;
+    text-align: center;
+    color: #8a8a8a;
+    border: 1px dashed #d5d5d5;
+    border-radius: 6px;
+}
+
+/* ---------- Loop Carousel ---------- */
+.elementskey-loop-carousel-card {
+    border-radius: 8px;
+}
+
+.elementskey-loop-carousel-body {
+    flex: 1;
+}
+
+.elementskey-off-canvas-trigger-icon ~ .elementskey-off-canvas-trigger-text {
+    margin-left: 8px;
+}
+
+/* ---------- Swiper nav shared with carousel widget ---------- */
+.elementskey-swiper-button-prev,
+.elementskey-swiper-button-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    font-size: 14px;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color 0.3s ease, opacity 0.3s ease;
+}
+
+.elementskey-swiper-button-prev:hover,
+.elementskey-swiper-button-next:hover {
+}
+
+.elementskey-swiper-button-prev {
+    left: 12px;
+}
+
+.elementskey-swiper-button-next {
+    right: 12px;
+}
+
+.elementskey-custom-arrow {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.elementskey-custom-arrow::after {
+    content: none !important;
+    display: none !important;
+}
+
+.elementskey-media-carousel-widget .elementskey-custom-arrow::after,
+.elementskey-slides-widget .elementskey-custom-arrow::after,
+.elementskey-testimonial-carousel-widget .elementskey-custom-arrow::after {
+    content: none !important;
+    display: none !important;
+}
+
+.elementskey-custom-arrow .elementskey-arrow-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    width: 20px;
+    height: 20px;
+    line-height: 1;
+}
+
+.elementskey-custom-arrow .elementskey-arrow-icon i {
+    font-size: 20px;
+}
+
+.elementskey-custom-arrow .elementskey-arrow-icon svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor !important;
+}
+
+.elementskey-nav-outside .elementskey-swiper-button-prev {
+    left: -52px;
+}
+
+.elementskey-nav-outside .elementskey-swiper-button-next {
+    right: -52px;
+}
+
+.elementskey-swiper,
+.elementskey-media-carousel,
+.elementskey-slides,
+.elementskey-testimonial-carousel {
+    position: relative;
+}
+
+/* Generic swiper nav used by slides, media & testimonial carousels */
+.elementskey-slides-widget .swiper-button-prev,
+.elementskey-slides-widget .swiper-button-next,
+.elementskey-media-carousel-widget .swiper-button-prev,
+.elementskey-media-carousel-widget .swiper-button-next,
+.elementskey-testimonial-carousel-widget .swiper-button-prev,
+.elementskey-testimonial-carousel-widget .swiper-button-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    width: 40px;
+    height: 40px;
+    margin-top: 0;
+    border-radius: 50%;
+    background: #fff;
+    color: #1f2937;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.15);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.elementskey-slides-widget .swiper-button-prev,
+.elementskey-media-carousel-widget .swiper-button-prev,
+.elementskey-testimonial-carousel-widget .swiper-button-prev {
+    left: 12px;
+}
+
+.elementskey-slides-widget .swiper-button-next,
+.elementskey-media-carousel-widget .swiper-button-next,
+.elementskey-testimonial-carousel-widget .swiper-button-next {
+    right: 12px;
+}
+
+.elementskey-slides-widget .swiper-button-prev:hover,
+.elementskey-slides-widget .swiper-button-next:hover,
+.elementskey-media-carousel-widget .swiper-button-prev:hover,
+.elementskey-media-carousel-widget .swiper-button-next:hover,
+.elementskey-testimonial-carousel-widget .swiper-button-prev:hover,
+.elementskey-testimonial-carousel-widget .swiper-button-next:hover {
+    background: #4361ee;
+    color: #fff;
+}
+
+.elementskey-nav-outside .swiper-button-prev {
+    left: -52px;
+}
+
+.elementskey-nav-outside .swiper-button-next {
+    right: -52px;
+}
+
+.elementskey-swiper-pagination {
+    position: static;
+    margin-top: 18px;
+}
+
+.elementskey-slides-widget .swiper-pagination,
+.elementskey-media-carousel-widget .swiper-pagination,
+.elementskey-testimonial-carousel-widget .swiper-pagination {
+    position: static;
+    margin-top: 18px;
+    text-align: center;
+}
+
+.elementskey-slides-widget .swiper-pagination-bullet,
+.elementskey-media-carousel-widget .swiper-pagination-bullet,
+.elementskey-testimonial-carousel-widget .swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+    opacity: 1;
+    background: #d1d5db;
+}
+
+.elementskey-slides-widget .swiper-pagination-bullet-active,
+.elementskey-media-carousel-widget .swiper-pagination-bullet-active,
+.elementskey-testimonial-carousel-widget .swiper-pagination-bullet-active {
+    background: #4361ee;
+}
+
+.elementskey-swiper-pagination .swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+    opacity: 1;
+}
+
+.elementskey-swiper-pagination .swiper-pagination-bullet-active {
+}
+
+/* ---------- Posts list layout ---------- */
+.elementskey-posts-list .elementskey-post-card {
+    flex-direction: row;
+    margin-bottom: 20px;
+}
+
+.elementskey-posts-list .elementskey-post-thumb {
+    width: 30%;
+    flex-shrink: 0;
+}
+
+.elementskey-posts-list .elementskey-post-thumb img {
+    height: 100%;
+}
+
+.elementskey-posts-list .elementskey-post-body {
+    justify-content: center;
+}
+
+@media (max-width: 767px) {
+    .elementskey-posts-list .elementskey-post-card {
+        flex-direction: column;
+    }
+
+    .elementskey-posts-list .elementskey-post-thumb {
+        width: 100%;
+    }
+
+    .elementskey-posts-list .elementskey-post-thumb img {
+        height: 200px;
+    }
+}
+
+/* ---------- Portfolio ---------- */
+.elementskey-portfolio-filter {
+    text-align: center;
+    margin-bottom: 26px;
+}
+
+.elementskey-portfolio-filter-btn {
+    display: inline-block;
+    margin: 0 4px 10px;
+    padding: 9px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.elementskey-portfolio-filter-btn:hover {
+}
+
+.elementskey-portfolio-filter-btn.is-active {
+}
+
+/* ---------- Off-Canvas ---------- */
+.elementskey-off-canvas-widget {
+    position: relative;
+}
+
+.elementskey-off-canvas-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.elementskey-off-canvas-trigger:hover {
+}
+
+.elementskey-off-canvas-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9998;
+    background: rgba(0, 0, 0, 0.55);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.elementskey-off-canvas-panel {
+    position: fixed;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.2);
+    transition: transform 0.35s ease;
+}
+
+.elementskey-off-canvas-panel.elementskey-pos-left {
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 340px;
+    transform: translateX(-105%);
+}
+
+.elementskey-off-canvas-panel.elementskey-pos-right {
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 340px;
+    transform: translateX(105%);
+}
+
+.elementskey-off-canvas-panel.elementskey-pos-top {
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 320px;
+    transform: translateY(-105%);
+}
+
+.elementskey-off-canvas-panel.elementskey-pos-bottom {
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 320px;
+    transform: translateY(105%);
+}
+
+.elementskey-off-canvas-widget.is-open .elementskey-off-canvas-overlay {
+    opacity: 1;
+    visibility: visible;
+}
+
+.elementskey-off-canvas-widget.is-open .elementskey-off-canvas-panel {
+    transform: translate(0, 0);
+}
+
+.elementskey-off-canvas-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.elementskey-off-canvas-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.elementskey-off-canvas-close {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 50%;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.elementskey-off-canvas-close:hover {
+}
+
+.elementskey-off-canvas-body {
+    padding: 20px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.elementskey-off-canvas-content {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.elementskey-off-canvas-content a {
+    text-decoration: none;
+}
+
+/* ---------- Editor adjustments ---------- */
+.elementor-editor-active .elementskey-off-canvas-panel,
+.elementor-editor-active .elementskey-off-canvas-overlay {
+    display: none;
+}
+
+/* ==========================================================================
+   Batch 4: Icon List | Counter | Spacer | Testimonial | Tabs
+   ========================================================================== */
+
+/* ---------- Icon List ---------- */
+.elementskey-icon-list-widget {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.elementskey-icon-list-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.elementskey-icon-list-link {
+    display: flex;
+    align-items: center;
+    gap: inherit;
+    color: inherit;
+    text-decoration: none;
+}
+
+.elementskey-icon-list-link:hover {
+}
+
+.elementskey-icon-list-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.elementskey-icon-list-icon i,
+.elementskey-icon-list-icon svg {
+    font-size: 16px;
+    width: 1em;
+    height: 1em;
+    line-height: 1;
+    fill: currentColor;
+}
+
+.elementskey-icon-list-text {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* ---------- Counter ---------- */
+.elementskey-counter-widget {
+    text-align: center;
+}
+
+.elementskey-counter-number {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.elementskey-counter-prefix,
+.elementskey-counter-suffix {
+    font-weight: inherit;
+}
+
+.elementskey-counter-title {
+    margin-top: 8px;
+    font-size: 16px;
+}
+
+/* ---------- Spacer ---------- */
+.elementskey-spacer {
+    display: block;
+    height: 50px;
+}
+
+.elementor-editor-active .elementskey-spacer {
+    background: repeating-linear-gradient(
+        -45deg,
+        transparent,
+        transparent 4px,
+        rgba(67, 97, 238, 0.12) 4px,
+        rgba(67, 97, 238, 0.12) 8px
+    );
+}
+
+.elementskey-spacer-helper {
+    display: none;
+}
+
+.elementor-editor-active .elementskey-spacer-helper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: rgba(67, 97, 238, 0.5);
+}
+
+/* ---------- Testimonial ---------- */
+.elementskey-testimonial-widget {
+    text-align: center;
+}
+
+.elementskey-testimonial-card {
+    position: relative;
+    padding: 32px 28px;
+    background: #fff;
+    border: 1px solid #e6e6e6;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.elementskey-testimonial-mark {
+    position: absolute;
+    top: 8px;
+    left: 20px;
+    font-size: 64px;
+    line-height: 1;
+    opacity: 0.25;
+    pointer-events: none;
+}
+
+.elementskey-testimonial-rating {
+    margin-bottom: 12px;
+    font-size: 18px;
+    line-height: 1;
+}
+
+.elementskey-testimonial-star.is-filled {
+}
+
+.elementskey-testimonial-quote {
+    margin: 0 0 22px;
+    font-size: 17px;
+    line-height: 1.7;
+    font-style: italic;
+}
+
+.elementskey-testimonial-author-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.elementskey-testimonial-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.elementskey-testimonial-author-meta {
+    text-align: left;
+}
+
+.elementskey-testimonial-author {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.elementskey-testimonial-role {
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+/* ---------- Tabs ---------- */
+.elementskey-tabs-widget {
+    display: flex;
+    flex-direction: column;
+}
+
+.elementskey-tabs-widget.elementskey-tabs-pos-left,
+.elementskey-tabs-widget.elementskey-tabs-pos-right {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.elementskey-tabs-widget.elementskey-tabs-pos-right {
+    flex-direction: row-reverse;
+}
+
+.elementskey-tabs-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.elementskey-tabs-pos-left .elementskey-tabs-nav,
+.elementskey-tabs-pos-right .elementskey-tabs-nav {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    min-width: 180px;
+}
+
+.elementskey-tab-item,
+.elementskey-tab-item:hover,
+.elementskey-tab-item:focus,
+.elementskey-tab-item:active {
+    -webkit-appearance: none;
+    appearance: none;
+    border: 0;
+    background-color: transparent;
+    background-image: none;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    color: inherit;
+    text-align: inherit;
+    letter-spacing: inherit;
+    text-transform: inherit;
+    line-height: inherit;
+    text-decoration: none;
+    outline: 0;
+    box-shadow: none;
+}
+
+.elementskey-tab-item.elementskey-tab-item:hover,
+.elementskey-tab-item.elementskey-tab-item:focus,
+.elementskey-tab-item.elementskey-tab-item:active {
+    background-color: transparent;
+    background-image: none;
+    color: inherit;
+    text-decoration: none;
+    box-shadow: none;
+}
+
+.elementskey-tab-item:focus-visible {
+    outline: 2px solid #4361ee;
+    outline-offset: 2px;
+}
+
+.elementskey-tab-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background: #f5f5f5;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.elementskey-tab-item:hover .elementskey-tab-title {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.elementskey-tab-item.is-active .elementskey-tab-title {
+}
+
+.elementskey-tab-icon {
+    display: inline-flex;
+    line-height: 0;
+}
+
+.elementskey-tab-panes {
+    flex: 1;
+    margin-top: 16px;
+    padding: 24px;
+    border: 1px solid #e6e6e6;
+    border-radius: 10px;
+}
+
+.elementskey-tabs-pos-left .elementskey-tab-panes,
+.elementskey-tabs-pos-right .elementskey-tab-panes {
+    margin-top: 0;
+}
+
+.elementskey-tab-pane {
+    display: none;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.elementskey-tab-pane.is-active {
+    display: block;
+}
+
+/* ==========================================================================
+   Batch 5: Accordion | Social Icons | SoundCloud | Shortcode
+   ========================================================================== */
+
+/* ---------- Accordion ---------- */
+.elementskey-accordion-widget {
+    display: block;
+}
+
+.elementskey-accordion-item {
+    margin-bottom: 10px;
+}
+
+.elementskey-accordion-item:last-child {
+    margin-bottom: 0;
+}
+
+.elementskey-accordion-header {
+    display: flex;
+    align-items: center;
+    padding: 16px 18px;
+    background: #f5f5f5;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    user-select: none;
+}
+
+.elementskey-accordion-item.is-active .elementskey-accordion-header {
+}
+
+.elementskey-accordion-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.elementskey-accordion-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.elementskey-accordion-icon-open {
+    display: none;
+}
+
+.elementskey-accordion-item.is-active .elementskey-accordion-icon-close {
+    display: none;
+}
+
+.elementskey-accordion-item.is-active .elementskey-accordion-icon-open {
+    display: inline-flex;
+}
+
+.elementskey-accordion-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease;
+}
+
+.elementskey-accordion-content {
+    padding: 16px 18px;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* ---------- Social Icons ---------- */
+.elementskey-social-icons-widget {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.elementskey-social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.elementskey-social-icon:hover {
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+.elementskey-social-icon i,
+.elementskey-social-icon svg {
+    font-size: 16px;
+    width: 1em;
+    height: 1em;
+    line-height: 1;
+    fill: currentColor;
+}
+
+/* ---------- SoundCloud ---------- */
+.elementskey-soundcloud-widget {
+    text-align: center;
+}
+
+.elementskey-soundcloud-embed {
+    display: inline-block;
+    width: 100%;
+    max-width: 100%;
+}
+
+.elementskey-soundcloud-embed iframe {
+    display: block;
+    border: 0;
+}
+
+/* ---------- Shortcode ---------- */
+.elementskey-shortcode-widget {
+    display: block;
+}
+
+/* ---------- Slides ---------- */
+.elementskey-slides-widget {
+    position: relative;
+}
+
+.elementskey-slides-widget .swiper-button-prev,
+.elementskey-slides-widget .swiper-button-next {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+}
+
+.elementskey-slides-widget .swiper-button-prev::after,
+.elementskey-slides-widget .swiper-button-next::after {
+    font-size: 16px;
+}
+
+.elementskey-slide {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.elementskey-slide-bg {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+}
+
+.elementskey-slide-bg::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+}
+
+.elementskey-slide-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 40px 20px;
+    max-width: 720px;
+}
+
+.elementskey-slide-title {
+    font-size: 42px;
+    line-height: 1.15;
+    margin: 0 0 12px;
+}
+
+.elementskey-slide-subtitle {
+    font-size: 18px;
+    margin: 0 0 24px;
+}
+
+.elementskey-slide-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.elementskey-slide-btn:hover {
+}
+
+/* ---------- Media Carousel ---------- */
+.elementskey-media-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+}
+
+.elementskey-media-image {
+    overflow: hidden;
+}
+
+.elementskey-media-image img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.elementskey-media-caption {
+    padding: 14px;
+}
+
+.elementskey-media-caption h3 {
+    margin: 0 0 6px;
+    font-size: 16px;
+}
+
+.elementskey-media-caption p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* ---------- Testimonial Carousel ---------- */
+.elementskey-testimonial-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 28px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.elementskey-testimonial-stars {
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.elementskey-testimonial-content {
+    font-size: 15px;
+    line-height: 1.7;
+    flex-grow: 1;
+}
+
+.elementskey-testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.elementskey-testimonial-author img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.elementskey-testimonial-name {
+    font-weight: 600;
+}
+
+.elementskey-testimonial-role {
+    font-size: 13px;
+}
+
+.elementskey-testimonial-carousel-widget .swiper-pagination-bullet {
+}
+
+/* ---------- Video Playlist ---------- */
+.elementskey-video-playlist-widget {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.elementskey-video-playlist-widget.is-top {
+    flex-direction: column;
+}
+
+.elementskey-video-player {
+    flex: 1 1 60%;
+    min-width: 0;
+}
+
+.elementskey-video-player iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 8px;
+    display: block;
+}
+
+.elementskey-video-playlist-list {
+    flex: 1 1 40%;
+    min-width: 0;
+    max-height: 340px;
+    overflow-y: auto;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 8px;
+    background: #fafbfc;
+}
+
+.elementskey-video-playlist-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.elementskey-video-playlist-list::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+.elementskey-playlist-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    border: 1px solid transparent;
+    transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.elementskey-playlist-item:hover {
+    background: #eef2ff;
+    transform: translateX(3px);
+}
+
+.elementskey-playlist-item.is-active {
+    border-color: transparent;
+}
+
+.elementskey-playlist-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    font-size: 11px;
+}
+
+.elementskey-playlist-item.is-active .elementskey-playlist-icon {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.elementskey-playlist-title {
+    font-weight: 600;
+}
+
+/* ---------- Lottie ---------- */
+.elementskey-lottie-widget {
+    text-align: center;
+}
+
+.elementskey-lottie {
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+}
+
+/* ---------- Flip Box ---------- */
+.elementskey-flip-box {
+    perspective: 1200px;
+}
+
+.elementskey-flip-box-inner {
+    position: relative;
+    min-height: 300px;
+    transform-style: preserve-3d;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.elementskey-flip-box:hover .elementskey-flip-box-inner,
+.elementskey-flip-box:focus-within .elementskey-flip-box-inner {
+    transform: rotateY(180deg);
+}
+
+.elementskey-flip-face {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    padding: 28px;
+}
+
+.elementskey-flip-face-front {
+}
+
+.elementskey-flip-face-back {
+    transform: rotateY(180deg);
+}
+
+.elementskey-flip-content {
+    text-align: center;
+}
+
+.elementskey-flip-icon {
+    font-size: 42px;
+    margin-bottom: 14px;
+}
+
+.elementskey-flip-title {
+    font-size: 22px;
+    margin: 0 0 10px;
+}
+
+.elementskey-flip-text {
+    font-size: 14px;
+    opacity: 0.9;
+    margin: 0 0 18px;
+}
+
+.elementskey-flip-btn {
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ---------- Price List ---------- */
+.elementskey-price-list-item {
+    position: relative;
+    padding: 14px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.elementskey-price-list-item:last-child {
+    border-bottom: 0;
+}
+
+.elementskey-price-list-head {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.elementskey-price-list-title {
+    font-weight: 600;
+    font-size: 17px;
+}
+
+.elementskey-price-list-line {
+    flex: 1;
+    border-bottom: 1px dotted #cbd5e1;
+    transform: translateY(-4px);
+}
+
+.elementskey-price-list-price {
+    font-weight: 700;
+    font-size: 17px;
+    white-space: nowrap;
+}
+
+.elementskey-price-list-desc {
+    font-size: 14px;
+    margin: 6px 0 0;
+}
+
+.elementskey-price-list-badge {
+    position: absolute;
+    top: -8px;
+    right: 0;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* ---------- Price Table ---------- */
+.elementskey-price-table-widget {
+    display: flex;
+}
+
+.elementskey-price-table {
+    width: 100%;
+    background: #fff;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.elementskey-price-table.is-featured {
+    border-color: #f59e0b;
+}
+
+.elementskey-price-table:hover {
+    transform: translateY(-4px);
+}
+
+.elementskey-price-table-header {
+    text-align: center;
+    padding: 28px 20px;
+}
+
+.elementskey-price-table-title {
+    margin: 0 0 4px;
+    font-size: 20px;
+}
+
+.elementskey-price-table-subtitle {
+    font-size: 13px;
+    opacity: 0.85;
+    margin-bottom: 14px;
+}
+
+.elementskey-price-table-price-wrap {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 6px;
+}
+
+.elementskey-price-table-price {
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.elementskey-price-table-period {
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+.elementskey-price-table-features {
+    list-style: none;
+    margin: 0;
+    padding: 22px 26px;
+}
+
+.elementskey-price-table-features li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    font-size: 15px;
+}
+
+.elementskey-price-table-check {
+    font-weight: 700;
+}
+
+.elementskey-price-table-features li.is-excluded {
+}
+
+.elementskey-price-table-features li.is-excluded .elementskey-price-table-check {
+}
+
+.elementskey-price-table-footer {
+    padding: 0 26px 26px;
+    text-align: center;
+}
+
+.elementskey-price-table-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.elementskey-price-table-btn:hover {
+}
+
+/* ---------- Call to Action ---------- */
+.elementskey-cta {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 60px 30px;
+}
+
+.elementskey-cta::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.elementskey-cta-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.elementskey-cta-title {
+    font-size: 34px;
+    margin: 0 0 12px;
+}
+
+.elementskey-cta-description {
+    font-size: 16px;
+    margin: 0 0 24px;
+}
+
+.elementskey-cta-buttons {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.elementskey-cta-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.elementskey-cta-btn-secondary {
+    background: transparent;
+    border-style: solid;
+}
+
+/* ---------- Reviews ---------- */
+.elementskey-reviews-widget {
+    display: grid;
+    gap: 20px;
+}
+
+.elementskey-reviews-widget.elementskey-cols-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.elementskey-reviews-widget.elementskey-cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.elementskey-reviews-widget.elementskey-cols-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 1024px) {
+    .elementskey-reviews-widget.elementskey-cols-3,
+    .elementskey-reviews-widget.elementskey-cols-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 767px) {
+    .elementskey-reviews-widget.elementskey-cols-2,
+    .elementskey-reviews-widget.elementskey-cols-3,
+    .elementskey-reviews-widget.elementskey-cols-4 {
+        grid-template-columns: 1fr;
+    }
+}
+
+.elementskey-review-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.elementskey-review-stars {
+    font-size: 17px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.elementskey-review-comment {
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0 0 16px;
+}
+
+.elementskey-review-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.elementskey-review-author img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.elementskey-review-name {
+    font-weight: 600;
+}
+
+.elementskey-review-role {
+    font-size: 13px;
+}
+
+/* ---------- Link in Bio ---------- */
+.elementskey-bio-widget {
+    max-width: 420px;
+    margin: 0 auto;
+    background: #f7f7f7;
+    border-radius: 16px;
+    padding: 36px 28px;
+    text-align: center;
+}
+
+.elementskey-bio-avatar img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #fff;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.elementskey-bio-name {
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 16px;
+}
+
+.elementskey-bio-handle {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.elementskey-bio-text {
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.elementskey-bio-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.elementskey-bio-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 18px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.elementskey-bio-link:hover {
+    transform: translateY(-2px);
+    opacity: 0.92;
+}
+
+/* ---------- Link in Bio design variants ---------- */
+.elementskey-bio-widget.elementskey-bio-style-modern {
+    background: linear-gradient(160deg, #4f46e5, #7c3aed);
+    color: #fff;
+}
+
+.elementskey-bio-widget.elementskey-bio-style-modern .elementskey-bio-name,
+.elementskey-bio-widget.elementskey-bio-style-modern .elementskey-bio-handle,
+.elementskey-bio-widget.elementskey-bio-style-modern .elementskey-bio-text {
+    color: #fff;
+}
+
+.elementskey-bio-widget.elementskey-bio-style-modern .elementskey-bio-link {
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.elementskey-bio-widget.elementskey-bio-style-modern .elementskey-bio-avatar img {
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+.elementskey-bio-widget.elementskey-bio-style-minimal {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.elementskey-bio-widget.elementskey-bio-style-minimal .elementskey-bio-link {
+    background: #fff;
+    color: #1f2937;
+    border: 2px solid #e5e7eb;
+    font-weight: 600;
+}
+
+.elementskey-bio-widget.elementskey-bio-style-minimal .elementskey-bio-link:hover {
+    border-color: #4361ee;
+    color: #4361ee;
+    background: #fff;
+}
+
+.elementskey-bio-widget.elementskey-bio-style-dark {
+    background: #0f172a;
+    color: #fff;
+    border: 1px solid #1e293b;
+}
+
+.elementskey-bio-widget.elementskey-bio-style-dark .elementskey-bio-name {
+    color: #fff;
+}
+
+.elementskey-bio-widget.elementskey-bio-style-dark .elementskey-bio-handle {
+    color: #94a3b8;
+}
+
+.elementskey-bio-widget.elementskey-bio-style-dark .elementskey-bio-text {
+    color: #cbd5e1;
+}
+
+.elementskey-bio-widget.elementskey-bio-style-dark .elementskey-bio-link {
+    background: linear-gradient(120deg, #6366f1, #8b5cf6);
+    border: 0;
+}
+
+/* ---------- Form ---------- */
+.elementskey-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.elementskey-form [hidden] {
+    display: none !important;
+}
+
+.elementskey-form-progress {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    margin: 0;
+    padding: 0 0 12px;
+    border-bottom: 1px solid #d1d5db;
+    list-style: none;
+}
+
+.elementskey-form-progress li {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 14px;
+}
+
+.elementskey-form-progress span {
+    display: grid;
+    place-items: center;
+    min-width: 25px;
+    height: 25px;
+    padding-inline: 4px;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    font-size: 12px;
+}
+
+.elementskey-form-progress [aria-current="step"] {
+    color: #264bbe;
+    font-weight: 700;
+}
+
+.elementskey-form-step {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.elementskey-form-step legend {
+    margin-bottom: 8px;
+    padding: 0;
+    font-size: 1.1em;
+    font-weight: 700;
+}
+
+.elementskey-form-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.elementskey-form-nav button:not(.elementskey-form-submit) {
+    padding: 9px 16px;
+    border: 1px solid currentColor;
+    border-radius: 6px;
+    color: #264bbe;
+    background: transparent;
+    font: inherit;
+    cursor: pointer;
+}
+
+.elementskey-form-nav button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+.elementskey-form-group,
+.elementskey-form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.elementskey-form-group label,
+.elementskey-form-label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.elementskey-form-group input,
+.elementskey-form-group select,
+.elementskey-form-group textarea,
+.elementskey-form-control {
+    padding: 10px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 15px;
+    width: 100%;
+    box-sizing: border-box;
+    background: #fff;
+    color: #1f2937;
+}
+
+.elementskey-form-group input:focus,
+.elementskey-form-group select:focus,
+.elementskey-form-group textarea:focus,
+.elementskey-form-control:focus {
+    outline: none;
+    border-color: #4361ee;
+}
+
+.elementskey-form-submit {
+    border: 0;
+    border-radius: 6px;
+    padding: 12px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.elementskey-form-submit:hover {
+}
+
+.elementskey-form-message {
+    display: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.elementskey-form-message.is-success {
+    display: block;
+    background: #ecfdf5;
+    color: #065f46;
+}
+
+.elementskey-form-message.is-error {
+    display: block;
+    background: #fef2f2;
+    color: #991b1b;
+}
+
+/* ---------- Login ---------- */
+.elementskey-login-widget .elementskey-login-form {
+    max-width: 380px;
+}
+
+.elementskey-login-form p {
+    margin: 0 0 12px;
+}
+
+.elementskey-login-widget label {
+    display: block;
+    font-weight: 600;
+    font-size: 14px;
+    margin: 10px 0 6px;
+}
+
+.elementskey-login-widget input[type="text"],
+.elementskey-login-widget input[type="password"] {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.elementskey-login-widget .login-remember {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 12px 0;
+}
+
+.elementskey-login-widget .login-remember label {
+    margin: 0;
+    font-weight: 400;
+}
+
+.elementskey-login-widget input[type="submit"] {
+    border: 0;
+    border-radius: 6px;
+    padding: 12px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.elementskey-login-title {
+    font-size: 22px;
+    margin-bottom: 14px;
+}
+
+.elementskey-login-logged-in {
+}
+
+/* ---------- Animated Headline ---------- */
+.elementskey-animated-headline {
+    display: inline-block;
+    font-size: 40px;
+    line-height: 1.3;
+    font-weight: 800;
+}
+
+@media (max-width: 767px) {
+    .elementskey-animated-headline {
+        font-size: 30px;
+    }
+}
+
+.elementskey-headline-before,
+.elementskey-headline-after {
+}
+
+.elementskey-headline-words {
+    position: relative;
+    display: inline-block;
+    vertical-align: baseline;
+    min-width: 1ch;
+    padding: 2px 18px;
+    border-radius: 12px;
+    color: #fff;
+}
+
+.elementskey-headline-word {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(14px) scale(0.9);
+    transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    position: absolute;
+    left: 18px;
+    top: 2px;
+    white-space: nowrap;
+}
+
+.elementskey-headline-word.is-active {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    position: static;
+}
+
+.elementskey-headline-words[data-effect="blur"] .elementskey-headline-word {
+    opacity: 0;
+    filter: blur(12px);
+    transform: translateY(0) scale(1);
+    transition: opacity 0.6s ease, filter 0.6s ease;
+}
+
+.elementskey-headline-words[data-effect="blur"] .elementskey-headline-word.is-active {
+    opacity: 1;
+    filter: blur(0);
+}
+
+.elementskey-headline-words[data-effect="flip"] {
+    perspective: 600px;
+}
+
+.elementskey-headline-words[data-effect="flip"] .elementskey-headline-word {
+    opacity: 0;
+    transform: rotateX(90deg);
+    transform-origin: 50% 50%;
+    backface-visibility: hidden;
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.elementskey-headline-words[data-effect="flip"] .elementskey-headline-word.is-active {
+    opacity: 1;
+    transform: rotateX(0deg);
+}
+
+.elementskey-headline-words[data-effect="slide"] .elementskey-headline-word {
+    opacity: 0;
+    transform: translateX(50px);
+    transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.elementskey-headline-words[data-effect="slide"] .elementskey-headline-word.is-active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.elementskey-headline-words[data-effect="pop"] .elementskey-headline-word {
+    opacity: 0;
+    transform: scale(0.3);
+    transition: opacity 0.4s ease, transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.elementskey-headline-words[data-effect="pop"] .elementskey-headline-word.is-active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* ---------- Hotspot ---------- */
+.elementskey-hotspot-widget {
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+}
+
+.elementskey-hotspot {
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+}
+
+.elementskey-hotspot img {
+    display: block;
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.elementskey-hotspot-dot {
+    position: absolute;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    font-size: 16px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: 3px solid #fff;
+    transform: translate(-50%, -50%);
+    animation: elementskey-hotspot-pulse 2s infinite;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    z-index: 2;
+}
+
+.elementskey-hotspot-dot:hover {
+    transform: translate(-50%, -50%) scale(1.15);
+}
+
+@keyframes elementskey-hotspot-pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(67, 97, 238, 0.45);
+    }
+    70% {
+        box-shadow: 0 0 0 16px rgba(67, 97, 238, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(67, 97, 238, 0);
+    }
+}
+
+.elementskey-hotspot-tooltip {
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 14px);
+    transform: translateX(-50%) translateY(8px);
+    background: #fff;
+    color: #1f2937;
+    padding: 14px 18px;
+    border-radius: 12px;
+    width: 240px;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.18);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+    z-index: 5;
+    pointer-events: none;
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: left;
+    border: 1px solid #eef0f4;
+}
+
+.elementskey-hotspot-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 8px solid transparent;
+    border-top-color: #fff;
+}
+
+.elementskey-hotspot-tooltip strong {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 4px;
+    color: #4361ee;
+}
+
+.elementskey-hotspot-dot:hover .elementskey-hotspot-tooltip,
+.elementskey-hotspot-dot:focus .elementskey-hotspot-tooltip {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+.elementskey-hotspot-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #fff;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+/* ---------- Code Highlight ---------- */
+.elementskey-code-highlight {
+    position: relative;
+    background: #1f2937;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.elementskey-code-highlight pre {
+    margin: 0;
+    padding: 20px;
+    overflow-x: auto;
+    color: #e5e7eb;
+    font-size: 14px;
+    line-height: 1.6;
+    font-family: Consolas, Monaco, 'Courier New', monospace;
+}
+
+.elementskey-code-copy {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    border: 0;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.elementskey-code-copy:hover {
+    background: rgba(255, 255, 255, 0.22);
+}
+
+/* ---------- Countdown ---------- */
+.elementskey-countdown {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.elementskey-countdown-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    padding: 20px 26px;
+    min-width: 96px;
+    text-align: center;
+    border: 1px solid #e2e8f0;
+    position: relative;
+    overflow: hidden;
+}
+
+.elementskey-countdown-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #4361ee, #7209b7);
+}
+
+.elementskey-countdown-number {
+    display: block;
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+}
+
+.elementskey-countdown-label {
+    display: block;
+    font-size: 13px;
+    margin-top: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.elementskey-topbar-no .elementskey-countdown-box::before,
+.elementskey-topbar-hide .elementskey-countdown-box::before {
+    display: none;
+}
+
+/* Countdown design variants */
+.elementskey-countdown-style-solid .elementskey-countdown-box,
+.elementskey-countdown-style-gradient .elementskey-countdown-box,
+.elementskey-countdown-style-neon .elementskey-countdown-box {
+    border: none;
+}
+
+.elementskey-countdown-style-solid .elementskey-countdown-box {
+    background-color: #1f2937;
+    border-radius: 10px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
+}
+
+.elementskey-countdown-style-solid .elementskey-countdown-box::before {
+    display: none;
+}
+
+.elementskey-countdown-style-solid .elementskey-countdown-number {
+    color: #ffffff;
+}
+
+.elementskey-countdown-style-solid .elementskey-countdown-label {
+    color: #9ca3af;
+}
+
+.elementskey-countdown-style-gradient .elementskey-countdown-box {
+    background: linear-gradient(135deg, var(--ek-cd-g1, #4361ee), var(--ek-cd-g2, #7209b7));
+    border-radius: 16px;
+    box-shadow: 0 14px 30px rgba(67, 97, 238, 0.35);
+}
+
+.elementskey-countdown-style-gradient .elementskey-countdown-box::before {
+    display: none;
+}
+
+.elementskey-countdown-style-gradient .elementskey-countdown-number {
+    color: #ffffff;
+}
+
+.elementskey-countdown-style-gradient .elementskey-countdown-label {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.elementskey-countdown-style-minimal .elementskey-countdown-box {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    min-width: 82px;
+}
+
+.elementskey-countdown-style-minimal .elementskey-countdown-box::before {
+    display: none;
+}
+
+.elementskey-countdown-style-minimal .elementskey-countdown-number {
+    color: #4361ee;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 10px;
+    width: 100%;
+}
+
+.elementskey-countdown-style-minimal .elementskey-countdown-label {
+    color: #6b7280;
+}
+
+.elementskey-countdown-style-neon .elementskey-countdown-box {
+    background: #10121a;
+    border: 1px solid rgba(114, 9, 183, 0.45);
+    border-radius: 12px;
+    box-shadow: 0 0 22px rgba(114, 9, 183, 0.28), inset 0 0 18px rgba(67, 97, 238, 0.10);
+}
+
+.elementskey-countdown-style-neon .elementskey-countdown-box::before {
+    background: linear-gradient(90deg, #4361ee, #7209b7, #f72585);
+    height: 3px;
+}
+
+.elementskey-countdown-style-neon .elementskey-countdown-number {
+    color: #ffffff;
+    text-shadow: 0 0 12px rgba(67, 97, 238, 0.85);
+}
+
+.elementskey-countdown-style-neon .elementskey-countdown-label {
+    color: #b9c2d9;
+}
+
+/* ---------- Table of Content ---------- */
+.elementskey-toc {
+    background: #f7f7f7;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 18px 22px;
+}
+
+.elementskey-toc-title {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.elementskey-toc ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.elementskey-toc li {
+    margin-bottom: 6px;
+}
+
+.elementskey-toc a {
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.elementskey-toc a:hover {
+    text-decoration: underline;
+}
+
+.elementskey-toc-sidebar-col {
+    padding-left: 28px;
+}
+
+.elementskey-toc-sticky {
+    position: sticky;
+}
+
+.elementor-widget:has(.elementskey-toc-sticky),
+.elementor-widget:has(.elementskey-toc-sticky) .elementor-widget-container {
+    height: 100%;
+}
+
+.elementskey-toc-sidebar .elementskey-toc {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(17, 24, 39, 0.06);
+    padding: 20px 24px;
+}
+
+.elementskey-toc-sidebar .elementskey-toc-list {
+    max-height: calc(100vh - 150px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #c7cbdb transparent;
+}
+
+.elementskey-toc-sidebar .elementskey-toc-title {
+    font-size: 15px;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #f0f1f3;
+    padding-bottom: 12px;
+}
+
+.elementskey-toc-sidebar .elementskey-toc a {
+    display: block;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.elementskey-toc-sidebar .elementskey-toc a:hover {
+    text-decoration: none;
+}
+
+.elementskey-toc-sidebar .elementskey-toc .elementskey-toc-active {
+    font-weight: 600;
+}
+
+@media (max-width: 1023px) {
+    .elementskey-toc-sidebar-col {
+        display: none;
+    }
+}
+
+/* ---------- Progress Tracker ---------- */
+.elementskey-progress-tracker-item {
+    margin-bottom: 18px;
+}
+
+.elementskey-progress-tracker-head {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.elementskey-progress-tracker-description {
+    margin-bottom: 8px;
+}
+
+.elementskey-progress-tracker-bar {
+    height: 8px;
+    background: #eeeeee;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.elementskey-progress-tracker-percentage {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.elementskey-progress-tracker-fill {
+    height: 100%;
+    width: 0;
+    background: #4361ee;
+    border-radius: 50px;
+    transition: width 1.2s ease;
+}
+
+/* ---------- Blockquote ---------- */
+.elementskey-blockquote {
+    margin: 0;
+    padding: 24px 28px;
+    border-left: 4px solid #4361ee;
+    background: #f7f7f7;
+    border-radius: 0 8px 8px 0;
+}
+
+.elementskey-blockquote-text,
+.elementskey-blockquote-quote {
+    font-size: 18px;
+    font-style: italic;
+    line-height: 1.7;
+    margin: 0 0 14px;
+}
+
+.elementskey-blockquote-author {
+    font-weight: 700;
+}
+
+.elementskey-blockquote-author-name {
+    font-weight: 700;
+}
+
+.elementskey-blockquote-role,
+.elementskey-blockquote-author-role {
+    display: block;
+    font-size: 14px;
+}
+
+/* ---------- Facebook widgets ---------- */
+.elementskey-facebook-button,
+.elementskey-facebook-comments,
+.elementskey-facebook-embed,
+.elementskey-facebook-page {
+    min-height: 20px;
+}
+
+.elementskey-fb-static-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #1877f2;
+    color: #fff;
+    padding: 9px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.elementskey-fb-static-btn:hover {
+    background: #1467d8;
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+.elementskey-fb-demo {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: #fff;
+    padding: 8px 0;
+}
+
+.elementskey-fb-demo-item {
+    display: flex;
+    gap: 12px;
+    padding: 14px 18px;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.elementskey-fb-demo-item:last-child {
+    border-bottom: 0;
+}
+
+.elementskey-fb-demo-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    object-fit: cover;
+}
+
+.elementskey-fb-demo-meta {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.elementskey-fb-demo-name {
+    font-weight: 700;
+    color: #1f2937;
+    font-size: 14px;
+}
+
+.elementskey-fb-demo-time {
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+.elementskey-fb-demo-text {
+    color: #374151;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-top: 2px;
+}
+
+/* ---------- Template ---------- */
+.elementskey-template-widget {
+    display: block;
+}
+
+.elementskey-template-wrap-boxed {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+}
+
+.elementskey-template-wrap-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    padding: 24px;
+}
+
+/* ---------- Site / Page titles ---------- */
+.elementskey-site-logo img {
+    max-width: 100%;
+    height: auto;
+}
+
+.elementskey-site-title,
+.elementskey-page-title,
+.elementskey-archive-title {
+    margin: 0;
+}
+
+.elementskey-site-title a,
+.elementskey-page-title a {
+    text-decoration: none;
+}
+
+/* ---------- Sitemap ---------- */
+.elementskey-sitemap-group {
+    margin-bottom: 24px;
+}
+
+.elementskey-sitemap-type-title {
+    font-size: 18px;
+    color: #1f2937;
+    margin-bottom: 10px;
+}
+
+.elementskey-sitemap-count {
+    font-weight: 400;
+    font-size: 14px;
+    color: #9ca3af;
+}
+
+.elementskey-sitemap-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.elementskey-sitemap-list li {
+    padding: 6px 0;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.elementskey-sitemap-list a {
+    color: #4361ee;
+    text-decoration: none;
+}
+
+.elementskey-sitemap-list a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Menus ---------- */
+.elementskey-menu-widget {
+    position: relative;
+    --elementskey-menu-breakpoint: 767px;
+}
+
+.elementor-widget-elementskey_menu,
+.elementor-widget-elementskey_wp_menu {
+    position: relative;
+}
+
+.elementskey-menu-widget .elementskey-menu,
+.elementskey-menu-widget .elementskey-wp-menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.elementskey-menu-widget .elementskey-menu.is-horizontal,
+.elementskey-menu-widget .elementskey-wp-menu.is-horizontal,
+.elementskey-menu-widget .elementskey-wp-menu.elementskey-menu-style-default {
+    flex-direction: row;
+}
+
+.elementskey-menu-widget .elementskey-menu.is-vertical,
+.elementskey-menu-widget .elementskey-wp-menu.is-vertical {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+}
+
+.elementskey-menu-widget .elementskey-menu > li > a,
+.elementskey-menu-widget .elementskey-wp-menu > li > a {
+    text-decoration: none;
+    display: inline-block;
+}
+
+.elementskey-menu-widget .menu-item-has-children {
+    position: relative;
+}
+
+/* Dropdown caret (chevron) */
+.elementskey-menu-caret {
+    display: none;
+    width: 8px;
+    height: 8px;
+    margin-left: 7px;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+    box-sizing: border-box;
+    vertical-align: middle;
+}
+
+.elementskey-menu-widget .menu-item-has-children > a > .elementskey-menu-caret {
+    display: inline-block;
+}
+
+.elementskey-menu-widget .menu-item-has-children:hover > a > .elementskey-menu-caret,
+.elementskey-menu-widget .menu-item-has-children.is-open > a > .elementskey-menu-caret {
+    transform: rotate(225deg);
+}
+
+/* Overlay dropdown sub-menus */
+.elementskey-menu-widget .sub-menu {
+    list-style: none;
+    margin: 0;
+    padding: 8px 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 220px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    box-shadow: 0 12px 30px rgba(17, 24, 39, 0.10);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+}
+
+.elementskey-menu-widget .menu-item-has-children:hover > .sub-menu,
+.elementskey-menu-widget .menu-item-has-children.is-open > .sub-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.elementskey-menu-widget .sub-menu .sub-menu {
+    top: 0;
+    left: 100%;
+}
+
+.elementskey-menu-widget .elementskey-menu.is-vertical .sub-menu,
+.elementskey-menu-widget .elementskey-wp-menu.is-vertical .sub-menu,
+.elementskey-menu-widget .elementskey-wp-menu.elementskey-menu-style-vertical .sub-menu {
+    top: 0;
+    left: 100%;
+}
+
+.elementskey-menu-widget .sub-menu > li {
+    margin: 0;
+}
+
+.elementskey-menu-widget .sub-menu > li > a {
+    display: block;
+    padding: 9px 16px;
+    min-width: 100%;
+    white-space: nowrap;
+    color: #374151;
+}
+
+.elementskey-menu-widget .sub-menu > li:hover {
+    background: #f3f4f6;
+}
+
+.elementskey-menu-widget .sub-menu > li > a:hover {
+    color: #1f2937;
+}
+
+.elementskey-menu-widget .current-menu-item > a {
+    color: #4361ee;
+}
+
+/* ---------- WP Menu design variants ---------- */
+.elementskey-menu-widget .elementskey-wp-menu.elementskey-menu-style-pills li {
+    margin: 0;
+}
+
+.elementskey-menu-widget .elementskey-wp-menu.elementskey-menu-style-pills a {
+    display: inline-block;
+    padding: 7px 18px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+.elementskey-menu-widget .elementskey-wp-menu.elementskey-menu-style-pills a:hover {
+    background: #eef2ff;
+    color: #4361ee;
+}
+
+.elementskey-menu-widget .elementskey-wp-menu.elementskey-menu-style-underline a {
+    padding: 6px 2px;
+    position: relative;
+}
+
+.elementskey-menu-widget .elementskey-wp-menu.elementskey-menu-style-underline a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 2px;
+    border-radius: 2px;
+    background: #4361ee;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.elementskey-menu-widget .elementskey-wp-menu.elementskey-menu-style-underline a:hover::after,
+.elementskey-menu-widget .elementskey-wp-menu.elementskey-menu-style-underline .current-menu-item > a::after {
+    transform: scaleX(1);
+}
+
+.elementskey-menu-widget .elementskey-wp-menu.elementskey-menu-style-vertical {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+}
+
+.elementskey-menu-widget .elementskey-wp-menu.elementskey-menu-style-vertical a {
+    display: block;
+    padding: 10px 14px;
+    border-radius: 8px;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+.elementskey-menu-widget .elementskey-wp-menu.elementskey-menu-style-vertical a:hover {
+    background: #f3f4f6;
+    color: #1f2937;
+}
+
+/* ---------- Menu toggle (hamburger) ---------- */
+.elementskey-menu-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+}
+
+.elementskey-menu-toggle-bar {
+    display: block;
+    width: 24px;
+    height: 2px;
+    border-radius: 2px;
+    background: #1f2937;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.elementskey-menu-widget.is-open .elementskey-menu-toggle-bar:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.elementskey-menu-widget.is-open .elementskey-menu-toggle-bar:nth-child(2) {
+    opacity: 0;
+}
+
+.elementskey-menu-widget.is-open .elementskey-menu-toggle-bar:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ---------- Responsive / mobile ---------- */
+.elementskey-menu-widget.is-mobile .elementskey-menu-toggle {
+    display: flex;
+}
+
+.elementskey-menu-widget.is-mobile {
+    position: static;
+}
+
+.elementskey-menu-widget.is-mobile .elementskey-menu-container {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    max-height: 70vh;
+    overflow: auto;
+    padding: 12px 16px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    box-shadow: 0 15px 35px rgba(17, 24, 39, 0.12);
+    z-index: 998;
+}
+
+.elementskey-menu-widget.is-mobile.is-open > .elementskey-menu-container {
+    display: block;
+}
+
+.elementskey-menu-widget.is-mobile .elementskey-menu,
+.elementskey-menu-widget.is-mobile .elementskey-wp-menu {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+}
+
+.elementskey-menu-widget.is-mobile .elementskey-wp-menu.elementskey-menu-style-underline a::after {
+    left: 12px;
+    right: 12px;
+}
+
+/* Expand sub-menus inline instead of floating dropdowns */
+.elementskey-menu-widget.is-mobile .sub-menu {
+    position: static;
+    min-width: 0;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    padding: 0 0 0 16px;
+    margin: 4px 0;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    display: none;
+}
+
+.elementskey-menu-widget.is-mobile .sub-menu .sub-menu {
+    top: auto;
+    left: 0;
+}
+
+.elementskey-menu-widget.is-mobile .menu-item-has-children:hover > .sub-menu {
+    display: none;
+}
+
+.elementskey-menu-widget.is-mobile .menu-item-has-children.is-open > .sub-menu {
+    display: block;
+}
+
+/* Mobile: push dropdown indicator to the right edge of the menu item */
+.elementskey-menu-widget.is-mobile.is-caret-end .menu-item-has-children {
+    width: 100%;
+}
+
+.elementskey-menu-widget.is-mobile.is-caret-end .menu-item-has-children > a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.elementskey-menu-widget.is-mobile.is-caret-end .menu-item-has-children > a > .elementskey-menu-caret {
+    flex-shrink: 0;
+}
+
+/* Mega Menu */
+.elementskey-menu-widget .sub-menu.elementskey-mega-menu-sub {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 999;
+    min-width: max-content;
+    width: max-content;
+    max-width: min(920px, calc(100vw - 32px));
+    padding: 0;
+    overflow: visible;
+}
+
+.elementskey-menu-widget .elementskey-mega-menu-content {
+    padding: 0;
+}
+
+.elementskey-menu-widget.is-mega-center .elementskey-mega-menu-sub {
+    left: 50%;
+    right: auto;
+    transform: translate(-50%, 8px);
+}
+
+.elementskey-menu-widget.is-mega-center .menu-item-has-children:hover > .elementskey-mega-menu-sub,
+.elementskey-menu-widget.is-mega-center .menu-item-has-children.is-open > .elementskey-mega-menu-sub {
+    transform: translate(-50%, 0);
+}
+
+.elementskey-menu-widget.is-mobile .sub-menu.elementskey-mega-menu-sub {
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    left: 0;
+    right: auto;
+    transform: none;
+}
+
+.elementskey-menu-widget.is-mobile.is-mega-center .elementskey-mega-menu-sub {
+    left: auto;
+    right: auto;
+    transform: none;
+}
+
+/* Mega Menu: click trigger */
+.elementskey-menu-widget[data-menu-trigger="click"] .menu-item-has-children:hover > .sub-menu:not(.elementskey-mega-menu-sub) {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+}
+
+.elementskey-menu-widget[data-menu-trigger="click"] .menu-item-has-children.is-open > .sub-menu:not(.elementskey-mega-menu-sub),
+.elementskey-menu-widget[data-menu-trigger="click"] .menu-item-has-children.is-open > .elementskey-mega-menu-sub {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+}
+
+.elementskey-menu-widget[data-menu-trigger="click"] .menu-item-has-children.is-open > .elementskey-mega-menu-sub {
+    transform: translateY(0);
+}
+
+.elementskey-menu-widget.is-mega-center[data-menu-trigger="click"] .menu-item-has-children.is-open > .elementskey-mega-menu-sub {
+    transform: translate(-50%, 0);
+}
+
+.elementskey-menu-widget.is-mega-center[data-menu-trigger="click"] .menu-item-has-children:not(.is-open) > .elementskey-mega-menu-sub,
+.elementskey-menu-widget.is-mega-center[data-menu-trigger="click"] .menu-item-has-children:not(.is-open) > .sub-menu:not(.elementskey-mega-menu-sub) {
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(-50%, 8px);
+}
+
+.elementskey-menu-widget[data-menu-trigger="click"] .menu-item-has-children:not(.is-open) > .elementskey-mega-menu-sub {
+    transform: translateY(8px);
+}
+
+.elementskey-menu-widget.is-mega-center[data-menu-trigger="click"] .menu-item-has-children:not(.is-open) > .elementskey-mega-menu-sub {
+    transform: translate(-50%, 8px);
+}
+
+/* Mega Menu: menu item icon */
+.elementskey-menu-widget .elementskey-mega-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+    line-height: 1;
+    font-size: 1em;
+}
+
+.elementskey-menu-widget .elementskey-mega-icon i,
+.elementskey-menu-widget .elementskey-mega-icon svg {
+    display: block;
+    width: 1em;
+    height: 1em;
+}
+
+/* Mega Menu: menu item badge */
+.elementskey-menu-widget .elementskey-menu-badge {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 2px 8px;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.6;
+    color: #ffffff;
+    background-color: #4361ee;
+    border-radius: 999px;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+/* Mega Menu: full width panel spans the whole widget */
+.elementskey-menu-widget .elementskey-mega-menu-item.elementskey-mega-full {
+    position: relative;
+}
+
+.elementskey-menu-widget .elementskey-mega-menu-item.elementskey-mega-full > .sub-menu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    right: 50%;
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+
+.elementskey-menu-widget.is-mega-center .elementskey-mega-menu-item.elementskey-mega-full > .sub-menu {
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    transform: none;
+}
+
+.elementskey-menu-widget.is-mega-center .elementskey-mega-menu-item.elementskey-mega-full:hover > .sub-menu,
+.elementskey-menu-widget.is-mega-center .elementskey-mega-menu-item.elementskey-mega-full.is-open > .sub-menu {
+    transform: none;
+}
+
+.elementskey-menu-widget.is-mega-center[data-menu-trigger="click"] .elementskey-mega-menu-item.elementskey-mega-full > .sub-menu:not(.is-open) {
+    transform: none;
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* Mega Menu: panel widths */
+.elementskey-menu-widget .sub-menu.elementskey-mega-menu-sub.is-mega-auto {
+    min-width: max-content;
+    max-width: min(920px, calc(100vw - 32px));
+}
+
+.elementskey-menu-widget.is-mobile .elementskey-mega-menu-item.elementskey-mega-full {
+    position: relative;
+}
+
+.elementskey-menu-widget.is-mobile .elementskey-mega-menu-item.elementskey-mega-full > .sub-menu {
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    left: 0;
+    right: auto;
+    top: 100%;
+}
+
+/* Mega Menu: hide template panels on mobile */
+.elementskey-menu-widget.is-hide-mobile-template.is-mobile .elementskey-mega-menu-item > .sub-menu.elementskey-mega-menu-sub {
+    display: none;
+}
+
+/* ---------- Taxonomy Filter ---------- */
+.elementskey-tax-filter {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.elementskey-tax-filter-item {
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.elementskey-tax-filter-item:hover {
+}
+
+.elementskey-tax-filter-item.is-active {
+}
+
+.elementskey-tax-filter-count {
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+.elementskey-tax-filter-select {
+    padding: 10px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 15px;
+    min-width: 220px;
+}
+
+/* ---------- Search ---------- */
+.elementskey-search-wrap {
+    display: flex;
+    gap: 8px;
+    max-width: 480px;
+}
+
+.elementskey-search-widget[data-kph-live-search] .elementskey-search-wrap {
+    position: relative;
+}
+
+.elementskey-search-suggestions {
+    position: absolute;
+    z-index: 10;
+    inset-inline: 0;
+    inset-block-start: calc(100% + 6px);
+    max-height: 18rem;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background: #fff;
+    color: #1f2937;
+    text-align: start;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+}
+
+.elementskey-search-suggestions[hidden],
+.elementskey-search-suggestions [hidden] {
+    display: none;
+}
+
+.elementskey-search-suggestions ul {
+    list-style: none;
+    margin: 0;
+    padding: 4px;
+}
+
+.elementskey-search-suggestions a {
+    display: block;
+    padding: 10px 12px;
+    color: inherit;
+    overflow-wrap: anywhere;
+}
+
+.elementskey-search-suggestions a:hover,
+.elementskey-search-suggestions a[aria-selected="true"] {
+    background: #eff1ff;
+    color: #2539a8;
+}
+
+.elementskey-search-feedback {
+    margin: 0;
+    padding: 12px 16px;
+}
+
+.elementskey-search-field {
+    flex: 1;
+    padding: 11px 14px;
+    border: 1px solid;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.elementskey-search-field:focus {
+    outline: none;
+}
+
+.elementskey-search-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: 0;
+    border-radius: 6px;
+    padding: 11px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.elementskey-search-btn:hover {
+}
+
+.elementskey-hf-woocommerce .product .elementskey-woo-product-images .woocommerce-product-gallery {
+    float: none;
+    width: 100%;
+    margin: 0;
+}
+
+.elementskey-woo-product-images .woocommerce-product-gallery {
+    opacity: 1 !important;
+}
+
+.elementskey-woo-archive-products ul.products {
+    display: grid;
+    grid-template-columns: repeat(var(--elementskey-woo-columns, 3), minmax(0, 1fr));
+    gap: 24px;
+}
+
+.elementskey-woo-archive-products.elementskey-woo-archive-products ul.products::before,
+.elementskey-woo-archive-products.elementskey-woo-archive-products ul.products::after {
+    display: none;
+}
+
+.elementskey-woo-archive-products.elementskey-woo-archive-products ul.products.products li.product {
+    width: auto;
+    min-width: 0;
+    float: none;
+    margin: 0;
+}
+
+.elementskey-woo-catalog ul.products {
+    display: grid;
+    grid-template-columns: repeat(var(--elementskey-woo-columns, 4), minmax(0, 1fr));
+    gap: 24px;
+}
+
+.elementskey-woo-catalog.elementskey-woo-catalog ul.products::before,
+.elementskey-woo-catalog.elementskey-woo-catalog ul.products::after {
+    display: none;
+}
+
+.elementskey-woo-catalog.elementskey-woo-catalog ul.products.products li.product {
+    width: auto;
+    min-width: 0;
+    float: none;
+    margin: 0;
+}
+
+.elementskey-woo-mini-cart {
+    position: relative;
+    display: inline-block;
+}
+
+.elementskey-woo-mini-cart summary {
+    cursor: pointer;
+}
+
+.elementskey-woo-mini-cart-panel {
+    position: absolute;
+    z-index: 10;
+    inset-inline-end: 0;
+    inset-block-start: calc(100% + 8px);
+    width: min(20rem, 85vw);
+    max-height: min(32rem, 70vh);
+    overflow: auto;
+    padding: 1rem;
+    border: 1px solid #d1d5db;
+    background: #fff;
+    color: #1f2937;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+}
+
+@media (max-width: 767px) {
+    .elementskey-woo-archive-products ul.products {
+        grid-template-columns: repeat(var(--elementskey-woo-mobile-columns, 2), minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 420px) {
+    .elementskey-woo-archive-products ul.products {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* ---------- Breadcrumbs ---------- */
+.elementskey-breadcrumbs {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.elementskey-breadcrumbs a {
+    color: #4361ee;
+    text-decoration: none;
+}
+
+.elementskey-breadcrumbs a:hover {
+    text-decoration: underline;
+}
+
+.elementskey-breadcrumbs-current {
+    color: #4b5563;
+}
+
+.elementskey-breadcrumb-separator {
+    color: #9ca3af;
+}
+
+/* ---------- Post widgets ---------- */
+.elementskey-post-title {
+    margin: 0;
+}
+
+.elementskey-post-title a {
+    text-decoration: none;
+}
+
+.elementskey-post-excerpt {
+    color: #4b5563;
+    line-height: 1.7;
+}
+
+.elementskey-featured-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.elementskey-post-content {
+    line-height: 1.7;
+}
+
+.elementskey-author-box {
+    display: flex;
+    gap: 18px;
+    background: #f7f7f7;
+    border-radius: 10px;
+    padding: 24px;
+    align-items: flex-start;
+}
+
+.elementskey-author-box img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.elementskey-author-avatar {
+    flex-shrink: 0;
+}
+
+.elementskey-author-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.elementskey-author-box-top {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.elementskey-author-box-top .elementskey-author-avatar {
+    margin-bottom: 14px;
+}
+
+.elementskey-author-box-name,
+.elementskey-author-name {
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 6px;
+}
+
+.elementskey-author-box-bio,
+.elementskey-author-description {
+    color: #4b5563;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.elementskey-author-box a {
+    color: #4361ee;
+}
+
+.elementskey-post-comments {
+    margin-top: 20px;
+}
+
+.elementskey-post-comments .comment-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px;
+}
+
+.elementskey-post-comments .comment {
+    padding: 14px 0;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+/* ---------- Post Comments design variants ---------- */
+.elementskey-post-comments.elementskey-comments-style-cards .comment-list {
+    display: grid;
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.elementskey-post-comments.elementskey-comments-style-cards .comment {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+    background: #fff;
+}
+
+.elementskey-post-comments.elementskey-comments-style-bordered .comment {
+    border: 2px solid #eef0f4;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 14px;
+    border-left: 4px solid #4361ee;
+}
+
+.elementskey-post-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.elementskey-post-navigation a {
+    color: #4361ee;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.elementskey-post-navigation .elementskey-prev-link,
+.elementskey-post-navigation .elementskey-next-link,
+.elementskey-post-navigation .elementskey-post-nav-prev a,
+.elementskey-post-navigation .elementskey-post-nav-next a {
+    background: #f7f7f7;
+    border-radius: 8px;
+    padding: 12px 18px;
+    display: inline-block;
+    max-width: 46%;
+    box-sizing: border-box;
+}
+
+.elementskey-post-nav-prev,
+.elementskey-post-nav-next {
+    max-width: 50%;
+}
+
+.elementskey-post-navigation-arrow {
+    display: inline-block;
+    margin-right: 8px;
+    transition: transform 0.2s ease;
+}
+
+.elementskey-post-nav-next .elementskey-post-navigation-arrow {
+    margin-right: 0;
+    margin-left: 8px;
+}
+
+.elementskey-post-nav-prev a:hover .elementskey-post-navigation-arrow {
+    transform: translateX(-3px);
+}
+
+.elementskey-post-nav-next a:hover .elementskey-post-navigation-arrow {
+    transform: translateX(3px);
+}
+
+.elementskey-post-info {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: #4b5563;
+    font-size: 14px;
+}
+
+.elementskey-post-info-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.elementskey-post-info-item a {
+    color: #4361ee;
+    text-decoration: none;
+}
+
+.elementskey-post-info-separator {
+    color: #d1d5db;
+}
+
+/* ---------- Archive Posts ---------- */
+.elementskey-archive-posts {
+    display: grid;
+    gap: 24px;
+}
+
+.elementskey-archive-posts.elementskey-col-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.elementskey-archive-posts.elementskey-col-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.elementskey-archive-posts.elementskey-col-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 1024px) {
+    .elementskey-archive-posts.elementskey-col-3,
+    .elementskey-archive-posts.elementskey-col-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 767px) {
+    .elementskey-archive-posts.elementskey-col-2,
+    .elementskey-archive-posts.elementskey-col-3,
+    .elementskey-archive-posts.elementskey-col-4 {
+        grid-template-columns: 1fr;
+    }
+}
+
+.elementskey-archive-post-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.elementskey-archive-post-thumb img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.elementskey-archive-post-body {
+    padding: 18px;
+}
+
+.elementskey-archive-post-title {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.elementskey-archive-post-title a {
+    color: #1f2937;
+    text-decoration: none;
+}
+
+.elementskey-archive-post-title a:hover {
+    color: #4361ee;
+}
+
+.elementskey-archive-post-date {
+    color: #9ca3af;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.elementskey-archive-post-excerpt {
+    color: #4b5563;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.elementskey-archive-pagination {
+    margin-top: 24px;
+    display: flex;
+    justify-content: center;
+}
+
+.elementskey-archive-pagination .page-numbers {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 38px;
+    height: 38px;
+    padding: 0 10px;
+    margin: 0 4px;
+    border-radius: 6px;
+    background: #f3f4f6;
+    color: #1f2937;
+    text-decoration: none;
+}
+
+.elementskey-archive-pagination .page-numbers.current {
+    background: #4361ee;
+    color: #fff;
+}
+
+.elementskey-loop-pagination {
+    margin-top: 24px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.elementskey-loop-pagination .page-numbers {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 38px;
+    height: 38px;
+    padding: 0 12px;
+    border-radius: 6px;
+    background: #f3f4f6;
+    color: #1f2937;
+    text-decoration: none;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.elementskey-loop-pagination .page-numbers:hover,
+.elementskey-loop-pagination .page-numbers.current {
+    background: #4361ee;
+    color: #fff;
+}
+
+.elementskey-loop-pagination .elementskey-loop-load-more {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 0 24px;
+    border: 0;
+    border-radius: 6px;
+    background: #4361ee;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.elementskey-loop-pagination .elementskey-loop-load-more:hover {
+    background: #3549c9;
+}
+
+.elementskey-loop-pagination .elementskey-loop-load-more:disabled {
+    opacity: 0.7;
+    cursor: default;
+}
+
+.elementskey-loop-pagination .elementskey-loop-loading {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.elementskey-loop-pagination-infinite_scroll .elementskey-loop-load-more {
+    display: none;
+}
+
+.elementskey-loop-filter-grid .elementskey-loop-pagination-infinite_scroll .elementskey-loop-load-more {
+    display: inline-flex;
+}
+
+.elementskey-loop-filter-results[aria-busy="true"] {
+    opacity: .6;
+}
+
+.elementskey-loop-filter-status:empty {
+    display: none;
+}
+
+.elementskey-loop-pagination.is-finished {
+    display: none;
+}
+
+.elementskey-loop-template-prompt {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 40px 24px;
+    border: 2px dashed #cbd5e1;
+    border-radius: 8px;
+    background: #f8fafc;
+    text-align: center;
+}
+
+.elementskey-loop-template-prompt-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.elementskey-loop-template-prompt-note {
+    margin: 0;
+    max-width: 420px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #6b7280;
+}
+
+.elementskey-create-loop-template {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 0 24px;
+    border: 0;
+    border-radius: 6px;
+    background: #4361ee;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.elementskey-create-loop-template:hover {
+    background: #3549c9;
+}
+
+.elementskey-create-loop-template:disabled {
+    opacity: 0.7;
+    cursor: default;
+}
+
+/* ---------- Progress Tracker Animation Variants ---------- */
+.elementskey-progress-tracker-fill.elementskey-anim-gradient {
+    background-image: linear-gradient(90deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.4) 50%,
+        rgba(255, 255, 255, 0) 100%) !important;
+    background-size: 200% 100% !important;
+    animation: elementskey-pt-gradient 2s linear infinite;
+}
+
+.elementskey-progress-tracker-fill.elementskey-anim-striped {
+    background-image: linear-gradient(
+        45deg,
+        rgba(255, 255, 255, 0.25) 25%,
+        transparent 25%,
+        transparent 50%,
+        rgba(255, 255, 255, 0.25) 50%,
+        rgba(255, 255, 255, 0.25) 75%,
+        transparent 75%,
+        transparent
+    ) !important;
+    background-size: 1rem 1rem !important;
+    animation: elementskey-pt-striped 0.8s linear infinite;
+}
+
+.elementskey-progress-tracker-fill.elementskey-anim-bounce {
+    animation: elementskey-pt-bounce 1.4s ease forwards;
+}
+
+@keyframes elementskey-pt-gradient {
+    0% { background-position: 100% 0; }
+    100% { background-position: -100% 0; }
+}
+
+@keyframes elementskey-pt-striped {
+    0% { background-position: 1rem 0; }
+    100% { background-position: 0 0; }
+}
+
+@keyframes elementskey-pt-bounce {
+    0% { width: 0; transform: scaleX(0); transform-origin: left; }
+    60% { transform: scaleX(1.02); }
+    80% { transform: scaleX(0.98); }
+    100% { transform: scaleX(1); }
+}
+
+/* ---------- Nested Carousel ---------- */
+.elementskey-carousel-widget[data-elementskey-nested="yes"] .elementskey-carousel-slide-inner {
+    min-height: 1px;
+    will-change: transform;
+    transition: transform 0.3s ease;
+}
+
+.elementskey-carousel-widget[data-elementskey-nested="yes"] .elementskey-carousel-slide-inner .elementor-widget {
+    margin-bottom: 16px;
+}
+
+.elementskey-carousel-widget[data-elementskey-nested="yes"] .swiper-slide-active .elementskey-carousel-slide-inner {
+    transform: scale(1.02);
+}
+
+/* Reduced motion overrides */
+@media (prefers-reduced-motion: reduce) {
+    .elementskey-carousel-widget[data-elementskey-nested="yes"] .elementskey-carousel-slide-inner {
+        transition: none !important;
+    }
+    .elementskey-carousel-widget[data-elementskey-nested="yes"] .swiper-slide-active .elementskey-carousel-slide-inner {
+        transform: none !important;
+    }
+}
+
+/* ---------- Payment Buttons ---------- */
+.elementskey-payment-wrap {
+    display: block;
+}
+
+.elementskey-payment-form {
+    display: inline-block;
+    max-width: 100%;
+}
+
+.elementskey-payment-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 28px;
+    border: 0;
+    border-radius: 6px;
+    background-color: #1f2937;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.elementskey-payment-button:hover {
+    background-color: #111827;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.elementskey-payment-button:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+}
+
+.elementskey-payment-button.is-full {
+    width: 100%;
+}
+
+.elementskey-payment-notice {
+    padding: 12px 14px;
+    border-left: 4px solid #d63638;
+    border-radius: 4px;
+    background: #fcf0f1;
+    color: #3c434a;
+    font-size: 14px;
+    line-height: 1.5;
+}

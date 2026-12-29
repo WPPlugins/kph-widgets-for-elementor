@@ -1,0 +1,24 @@
+.elementor-element.elementskey-motion-sticky-top,
+.elementor-element.elementskey-motion-sticky-bottom {
+    position: sticky !important;
+}
+
+.elementor-element.elementskey-motion-sticky-top {
+    top: var(--elementskey-motion-offset, 0px) !important;
+    bottom: auto !important;
+}
+
+.elementor-element.elementskey-motion-sticky-bottom {
+    top: auto !important;
+    bottom: var(--elementskey-motion-offset, 0px) !important;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .elementor-element.elementskey-motion-move {
+        translate: var(--elementskey-motion-x, 0px) var(--elementskey-motion-y, 0px);
+    }
+
+    .elementor-element.elementskey-motion-fade {
+        opacity: var(--elementskey-motion-opacity, 1) !important;
+    }
+}

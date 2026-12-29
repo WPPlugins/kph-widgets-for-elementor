@@ -1,0 +1,130 @@
+.elementskey-nested-carousel {
+    min-inline-size: 0;
+}
+
+.elementskey-nested-carousel-track {
+    --ek-slide-count: var(--ek-nested-carousel-count, 1);
+    --ek-slide-gap: var(--ek-nested-carousel-gap, 16px);
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% - (var(--ek-slide-count) - 1) * var(--ek-slide-gap)) / var(--ek-slide-count));
+    gap: var(--ek-slide-gap);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+}
+
+.elementskey-nested-carousel[data-ready] > .elementskey-nested-carousel-track {
+    scrollbar-width: none;
+}
+
+.elementskey-nested-carousel-track > .elementor-element {
+    width: 100%;
+    min-width: 0;
+    scroll-snap-align: start;
+}
+
+.elementskey-nested-carousel-editor > .elementskey-nested-carousel-track {
+    grid-auto-flow: row;
+    grid-auto-columns: minmax(0, 1fr);
+    overflow: visible;
+}
+
+.elementskey-nested-carousel-editor > .elementskey-nested-carousel-track > .e-con {
+    min-block-size: 75px;
+    outline: 1px dashed currentColor;
+    outline-offset: -1px;
+}
+
+.elementskey-nested-carousel-controls,
+.elementskey-nested-carousel-dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.elementskey-nested-carousel-controls {
+    margin-block-start: 12px;
+}
+
+.elementskey-nested-carousel button {
+    font: inherit;
+}
+
+.elementskey-nested-carousel-previous,
+.elementskey-nested-carousel-next,
+.elementskey-nested-carousel-play,
+.elementskey-nested-carousel-dot {
+    display: inline-grid;
+    place-items: center;
+    min-block-size: 36px;
+    min-inline-size: 36px;
+    padding: 4px 8px;
+    border: 1px solid currentColor;
+    border-radius: 5px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+}
+
+.elementskey-nested-carousel :is(.elementskey-nested-carousel-controls, .elementskey-nested-carousel-play)[hidden] {
+    display: none;
+}
+
+.elementskey-nested-carousel-play {
+    margin-block-end: 12px;
+}
+
+.elementskey-nested-carousel-previous::before,
+.elementskey-nested-carousel-next::before {
+    content: '';
+    inline-size: 8px;
+    block-size: 8px;
+    border-block-end: 2px solid;
+    border-inline-end: 2px solid;
+    transform: rotate(-45deg);
+}
+
+.elementskey-nested-carousel-previous::before {
+    transform: rotate(135deg);
+}
+
+.elementskey-nested-carousel:dir(rtl) .elementskey-nested-carousel-next::before {
+    transform: rotate(45deg);
+}
+
+.elementskey-nested-carousel:dir(rtl) .elementskey-nested-carousel-previous::before {
+    transform: rotate(-135deg);
+}
+
+.elementskey-nested-carousel-dot {
+    min-block-size: 24px;
+    min-inline-size: 24px;
+    border: 0;
+    border-radius: 50%;
+}
+
+.elementskey-nested-carousel-dot::before {
+    content: '';
+    inline-size: 8px;
+    block-size: 8px;
+    border: 1px solid;
+    border-radius: 50%;
+}
+
+.elementskey-nested-carousel-dot[aria-current='true']::before {
+    background: currentColor;
+}
+
+.elementskey-nested-carousel :is(.elementskey-nested-carousel-previous, .elementskey-nested-carousel-next)[aria-disabled='true'] {
+    opacity: .4;
+    cursor: default;
+}
+
+.elementskey-nested-carousel-track:focus-visible,
+.elementskey-nested-carousel-controls button:focus-visible,
+.elementskey-nested-carousel-play:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}

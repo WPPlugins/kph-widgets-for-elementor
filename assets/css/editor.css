@@ -1,0 +1,22 @@
+.es-badge {
+    background: #e91e63;
+    color: #fff;
+    font-size: 10px;
+    line-height: 1.2;
+    padding: 2px 6px;
+    margin-left: 6px;
+    border-radius: 3px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    white-space: nowrap;
+    position: relative;
+    top: -1px;
+}
+
+.elementor-panel-elements .elementor-widget .es-badge,
+.elementor-panel-elements .elementor-element .es-badge {
+    opacity: 1;
+    visibility: visible;
+}

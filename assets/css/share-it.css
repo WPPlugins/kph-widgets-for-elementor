@@ -1,0 +1,74 @@
+.elementskey-share-it-widget {
+    width: 100%;
+}
+
+.elementskey-share-it-title {
+    margin: 0 0 12px;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.elementskey-share-it-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.elementskey-share-it-link {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border-radius: 999px;
+    box-sizing: border-box;
+    color: #ffffff;
+    background-color: #1f3a76;
+    font-size: 18px;
+    line-height: 1;
+    transition: color 0.2s ease, background-color 0.2s ease, fill 0.2s ease;
+}
+
+.elementskey-share-it-link:hover,
+.elementskey-share-it-link:focus {
+    color: #ffffff;
+    background-color: #365ea8;
+}
+
+.elementskey-share-it-link i {
+    font-size: inherit;
+    color: inherit;
+    display: inline-block;
+    line-height: 1;
+}
+
+.elementskey-share-it-link svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+    display: inline-block;
+    vertical-align: middle;
+    transition: fill 0.2s ease;
+}
+
+.elementskey-share-it-icon {
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.elementskey-share-it-copy.is-copied {
+    background-color: #198754;
+}
+
+.elementskey-share-it-editor-notice {
+    padding: 12px 14px;
+    border-radius: 8px;
+    color: #6b4f00;
+    background: #fff7d6;
+    border: 1px solid #f3da8b;
+    font-size: 13px;
+    line-height: 1.5;
+}

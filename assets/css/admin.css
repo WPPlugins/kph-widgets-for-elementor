@@ -1,0 +1,1272 @@
+/* ==========================================================
+   KPH Widgets - Premium Admin UI
+   ========================================================== */
+
+:root {
+    --elementskey-navy: #0a1d47;
+    --elementskey-navy-2: #14336f;
+    --elementskey-blue: #2f6fe0;
+    --elementskey-green: #1eb963;
+    --elementskey-ink: #122a57;
+    --elementskey-muted: #5d6e8b;
+    --elementskey-border: #e3e9f2;
+    --elementskey-surface: #fbfcfe;
+    --elementskey-shadow: 0 1px 2px rgba(16, 42, 92, 0.05), 0 16px 36px -22px rgba(16, 42, 92, 0.18);
+}
+
+.elementskey-admin-wrap {
+    margin-top: 24px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+.elementskey-admin-shell {
+    max-width: 1180px;
+    margin-right: 24px;
+    padding-bottom: 12px;
+}
+
+/* Hide native WP heading */
+.elementskey-admin-page-heading-catch {
+    display: none !important;
+}
+
+/* Hide third-party admin notices on this page */
+.elementskey-admin-wrap .notice:not(.elementskey-admin-notice),
+.elementskey-admin-wrap .e-notice,
+#wpbody-content > .notice:not(.elementskey-admin-notice),
+#wpbody-content > .error,
+#wpbody-content > .updated,
+#wpbody-content > .update-nag,
+#wpbody-content > .e-notice {
+    display: none !important;
+}
+
+/* ---------- Animations ---------- */
+@keyframes elementskey-fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* ---------- Hero ---------- */
+.elementskey-admin-hero {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 46px 48px 40px;
+    border-radius: 20px;
+    color: #ffffff;
+    background:
+        radial-gradient(620px 300px at 88% -30%, rgba(103, 155, 255, 0.5), transparent 62%),
+        radial-gradient(540px 280px at 4% 130%, rgba(64, 213, 178, 0.3), transparent 60%),
+        linear-gradient(135deg, var(--elementskey-navy) 0%, var(--elementskey-navy-2) 48%, #2156a8 100%);
+    box-shadow: 0 28px 60px -22px rgba(11, 31, 77, 0.55);
+    animation: elementskey-fade-up 0.55s ease both;
+}
+
+.elementskey-admin-hero:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(circle, rgba(255, 255, 255, 0.09) 1px, transparent 1.4px);
+    background-size: 22px 22px;
+    -webkit-mask-image: linear-gradient(135deg, rgba(0, 0, 0, 0.9), transparent 65%);
+    mask-image: linear-gradient(135deg, rgba(0, 0, 0, 0.9), transparent 65%);
+    pointer-events: none;
+}
+
+.elementskey-admin-hero:after {
+    content: "";
+    position: absolute;
+    right: -60px;
+    top: -90px;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.14), transparent 65%);
+    filter: blur(6px);
+    pointer-events: none;
+}
+
+.elementskey-admin-hero-left {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    position: relative;
+    z-index: 1;
+}
+
+.elementskey-admin-hero-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0.07));
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 12px 26px -10px rgba(0, 0, 0, 0.45);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    flex-shrink: 0;
+}
+
+.elementskey-admin-hero-title {
+    margin: 0;
+    color: #ffffff;
+    font-size: 36px;
+    line-height: 1.1;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.elementskey-admin-hero p {
+    margin: 8px 0 0;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 15px;
+}
+
+.elementskey-admin-version {
+    position: relative;
+    z-index: 1;
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.26);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    padding: 7px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+/* ---------- Success notice ---------- */
+.elementskey-admin-notice {
+    margin: 20px 0 0;
+    border: 1px solid #bfe8d2 !important;
+    border-left: 4px solid var(--elementskey-green) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 10px 24px -18px rgba(30, 185, 99, 0.6) !important;
+}
+
+.elementskey-admin-notice p {
+    font-size: 14px;
+}
+
+/* ---------- Stats ---------- */
+.elementskey-admin-stats-grid {
+    margin-top: 24px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    animation: elementskey-fade-up 0.55s ease 0.08s both;
+}
+
+.elementskey-admin-stat-card {
+    background: #ffffff;
+    border: 1px solid var(--elementskey-border);
+    border-radius: 18px;
+    padding: 28px 30px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    box-shadow: var(--elementskey-shadow);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.elementskey-admin-stat-card:hover {
+    transform: translateY(-3px);
+    border-color: #c9d8ef;
+    box-shadow: 0 20px 42px -18px rgba(16, 42, 92, 0.28);
+}
+
+.elementskey-admin-stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
+}
+
+.elementskey-admin-stat-card:hover .elementskey-admin-stat-icon {
+    transform: scale(1.08) rotate(-3deg);
+}
+
+.elementskey-admin-stat-icon-blue {
+    background: linear-gradient(135deg, #e9f1ff, #d9e7ff);
+    color: #2f6fe0;
+    box-shadow: inset 0 0 0 1px rgba(47, 111, 224, 0.08), 0 8px 18px -10px rgba(47, 111, 224, 0.55);
+}
+
+.elementskey-admin-stat-icon-green {
+    background: linear-gradient(135deg, #e8f9f0, #d3f3e2);
+    color: #16a34a;
+    box-shadow: inset 0 0 0 1px rgba(22, 163, 74, 0.08), 0 8px 18px -10px rgba(30, 185, 99, 0.55);
+}
+
+.elementskey-admin-stat-icon-orange {
+    background: linear-gradient(135deg, #fff1e6, #ffe3c9);
+    color: #ea7a2e;
+    box-shadow: inset 0 0 0 1px rgba(234, 122, 46, 0.08), 0 8px 18px -10px rgba(234, 122, 46, 0.5);
+}
+
+.elementskey-admin-stat-card strong {
+    display: block;
+    font-size: 40px;
+    line-height: 1;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    background: linear-gradient(120deg, var(--elementskey-ink), #2f6fe0);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.elementskey-admin-stat-card span {
+    display: block;
+    margin-top: 7px;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--elementskey-muted);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* ---------- Layout ---------- */
+.elementskey-admin-content-grid {
+    margin-top: 24px;
+    display: grid;
+    grid-template-columns: minmax(0, 2.2fr) minmax(280px, 1fr);
+    gap: 24px;
+    align-items: start;
+    animation: elementskey-fade-up 0.55s ease 0.16s both;
+}
+
+.elementskey-admin-main-form {
+    display: grid;
+    gap: 20px;
+    align-items: start;
+}
+
+.elementskey-admin-main-column {
+    display: grid;
+    gap: 20px;
+    align-items: start;
+}
+
+.elementskey-admin-role-intro {
+    margin: -4px 0 20px;
+    color: var(--elementskey-muted);
+    font-size: 13.5px;
+    line-height: 1.6;
+}
+
+.elementskey-role-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 22px;
+}
+
+.elementskey-role-tab {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 10px 14px;
+    border: 1px solid #e4eaf3;
+    border-radius: 12px;
+    background: var(--elementskey-surface);
+    color: var(--elementskey-ink);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.2;
+    transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.elementskey-role-tab span {
+    color: var(--elementskey-muted);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.elementskey-role-tab:hover,
+.elementskey-role-tab.is-active {
+    border-color: #bcd2f2;
+    background: #f1f6ff;
+    color: #163d88;
+    box-shadow: 0 8px 18px -14px rgba(47, 111, 224, 0.55);
+}
+
+.elementskey-role-tab.is-active span {
+    color: #2f6fe0;
+}
+
+.elementskey-role-policy-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+}
+
+.elementskey-role-policy-toolbar strong {
+    display: block;
+    color: var(--elementskey-ink);
+    font-size: 15px;
+}
+
+.elementskey-role-policy-toolbar .elementskey-admin-form-hint {
+    display: block;
+    margin-top: 3px;
+}
+
+.elementskey-role-policy-buttons {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.elementskey-role-policy-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    max-height: 540px;
+    overflow: auto;
+    padding: 12px;
+    border: 1px solid #e4eaf3;
+    border-radius: 14px;
+    background: var(--elementskey-surface);
+}
+
+.elementskey-role-policy-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 12px;
+    border: 1px solid #e4eaf3;
+    border-radius: 10px;
+    background: #ffffff;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.elementskey-role-policy-item:hover {
+    border-color: #bcd2f2;
+    background: #fbfdff;
+}
+
+.elementskey-role-policy-item input {
+    margin: 2px 0 0;
+    flex-shrink: 0;
+}
+
+.elementskey-role-policy-item strong {
+    display: block;
+    color: var(--elementskey-ink);
+    font-size: 13px;
+    line-height: 1.35;
+}
+
+.elementskey-role-policy-item small {
+    display: block;
+    margin-top: 3px;
+    color: var(--elementskey-muted);
+    font-size: 11.5px;
+    line-height: 1.45;
+}
+
+.elementskey-role-policy-item input:checked + span strong {
+    color: #163d88;
+}
+
+.elementskey-admin-panel-modules {
+    border-color: #d5e5fb;
+}
+
+.elementskey-admin-form-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    padding: 4px 2px 0;
+}
+
+.elementskey-admin-form-hint {
+    font-size: 12.5px;
+    color: var(--elementskey-muted);
+}
+
+.elementskey-admin-panel {
+    background: #ffffff;
+    border: 1px solid var(--elementskey-border);
+    border-radius: 18px;
+    padding: 30px 32px;
+    box-shadow: var(--elementskey-shadow);
+}
+
+.elementskey-admin-panel-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 22px;
+    font-size: 19px;
+    color: var(--elementskey-ink);
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #eef2f8;
+}
+
+.elementskey-admin-panel-title:before {
+    content: "";
+    width: 6px;
+    height: 18px;
+    border-radius: 4px;
+    background: linear-gradient(180deg, #2f6fe0, #7a9cf0);
+    flex-shrink: 0;
+}
+
+/* ---------- Widget cards ---------- */
+.elementskey-admin-widget-list {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.elementskey-admin-widget-list--grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.elementskey-admin-widget-card {
+    background: var(--elementskey-surface);
+    border: 1px solid #e4eaf3;
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease, background 0.2s ease;
+}
+
+.elementskey-admin-widget-card:hover {
+    background: #ffffff;
+    border-color: #bcd2f2;
+    box-shadow: 0 14px 30px -16px rgba(16, 42, 92, 0.25);
+    transform: translateY(-2px);
+}
+
+.elementskey-admin-widget-card-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.elementskey-admin-widget-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #edf3ff, #dce9ff);
+    color: #2f6fe0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+    box-shadow: inset 0 0 0 1px rgba(47, 111, 224, 0.08), 0 8px 16px -10px rgba(47, 111, 224, 0.5);
+}
+
+.elementskey-admin-widget-details h3 {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.25;
+    color: var(--elementskey-ink);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+.elementskey-admin-widget-details p {
+    margin: 5px 0 0;
+    font-size: 12.5px;
+    color: var(--elementskey-muted);
+    line-height: 1.55;
+}
+
+.elementskey-admin-widget-badge {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 5px;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: #f3e8ff;
+    color: #7c3aed;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.elementskey-admin-widget-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 18px;
+}
+
+.elementskey-admin-widget-filter {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 13px;
+    border: 1px solid #e4eaf3;
+    border-radius: 999px;
+    background: var(--elementskey-surface);
+    color: var(--elementskey-muted);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.elementskey-admin-widget-filter span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 18px;
+    padding: 2px 6px;
+    border-radius: 999px;
+    background: #eef1f6;
+    color: var(--elementskey-muted);
+    font-size: 10.5px;
+    font-weight: 700;
+}
+
+.elementskey-admin-widget-filter:hover {
+    border-color: #bcd2f2;
+    color: var(--elementskey-blue);
+}
+
+.elementskey-admin-widget-filter.is-active {
+    border-color: var(--elementskey-blue);
+    background: var(--elementskey-blue);
+    color: #ffffff;
+}
+
+.elementskey-admin-widget-filter.is-active span {
+    background: rgba(255, 255, 255, 0.22);
+    color: #ffffff;
+}
+
+.elementskey-admin-widget-card.is-hidden {
+    display: none;
+}
+
+.elementskey-admin-widget-toggle-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: auto;
+}
+
+/* ---------- Status pills ---------- */
+.elementskey-admin-widget-state {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.elementskey-admin-widget-state:before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+}
+
+.elementskey-admin-widget-state.is-on {
+    background: #e7f8ef;
+    color: #128a4a;
+}
+
+.elementskey-admin-widget-state.is-on:before {
+    background: var(--elementskey-green);
+    box-shadow: 0 0 0 3px rgba(30, 185, 99, 0.18);
+}
+
+.elementskey-admin-widget-state.is-off {
+    background: #eef1f6;
+    color: #7a8699;
+}
+
+.elementskey-admin-widget-state.is-off:before {
+    background: #aab4c5;
+}
+
+/* ---------- Toggle switch ---------- */
+.elementskey-switch {
+    position: relative;
+    display: inline-block;
+    width: 46px;
+    height: 26px;
+    flex-shrink: 0;
+}
+
+.elementskey-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.elementskey-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #d3dbe8;
+    border-radius: 999px;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.08);
+    transition: 0.2s;
+}
+
+.elementskey-slider:before {
+    content: "";
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    left: 3px;
+    top: 3px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+    transition: 0.2s;
+}
+
+.elementskey-switch input:checked + .elementskey-slider {
+    background: linear-gradient(135deg, #23c763, #15a048);
+    box-shadow: 0 0 0 3px rgba(35, 199, 99, 0.16);
+}
+
+.elementskey-switch input:checked + .elementskey-slider:before {
+    transform: translateX(20px);
+}
+
+.elementskey-switch input:focus-visible + .elementskey-slider {
+    outline: 2px solid #2f6fe0;
+    outline-offset: 2px;
+}
+
+/* ---------- Save button ---------- */
+.elementskey-admin-save-btn {
+    padding: 0 28px !important;
+    min-height: 46px !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    border-radius: 10px !important;
+    border: 0 !important;
+    background: linear-gradient(135deg, var(--elementskey-navy-2), #2f6fe0) !important;
+    box-shadow: 0 10px 22px -10px rgba(47, 111, 224, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.2) !important;
+    color: #ffffff !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease !important;
+}
+
+.elementskey-admin-save-btn:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.07);
+    box-shadow: 0 14px 26px -10px rgba(47, 111, 224, 0.7) !important;
+}
+
+.elementskey-admin-save-btn:active {
+    transform: translateY(0);
+}
+
+/* ---------- Lists ---------- */
+.elementskey-admin-list {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+    display: grid;
+    gap: 13px;
+}
+
+.elementskey-admin-list li {
+    position: relative;
+    padding-left: 24px;
+    color: #304868;
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.elementskey-admin-list li:before {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--elementskey-green);
+    font-weight: 700;
+}
+
+.elementskey-admin-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: sticky;
+    top: 64px;
+}
+
+.elementskey-admin-panel-tips {
+    background: linear-gradient(160deg, #f0f6ff, #e7f1ff);
+    border-color: #d5e5fb;
+}
+
+.elementskey-admin-panel-tips .elementskey-admin-panel-title {
+    border-bottom-color: #d5e5fb;
+}
+
+/* ---------- Footer ---------- */
+.elementskey-admin-footer {
+    margin-top: 26px;
+    padding: 18px 26px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    background: linear-gradient(90deg, rgba(20, 51, 111, 0.06), rgba(47, 111, 224, 0.06));
+    border: 1px dashed #cdd9ec;
+    border-radius: 14px;
+    color: #5a6b86;
+    font-size: 13px;
+}
+
+.elementskey-admin-footer-brand {
+    font-weight: 800;
+    color: var(--elementskey-ink);
+    letter-spacing: -0.01em;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1100px) {
+    .elementskey-admin-content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .elementskey-admin-sidebar {
+        position: static;
+    }
+}
+
+@media (max-width: 900px) {
+    .elementskey-admin-widget-list,
+    .elementskey-admin-widget-list--grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .elementskey-role-policy-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 782px) {
+    .elementskey-admin-shell {
+        margin-right: 12px;
+    }
+
+    .elementskey-admin-hero {
+        padding: 26px 22px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .elementskey-admin-hero-title {
+        font-size: 27px;
+    }
+
+    .elementskey-admin-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .elementskey-admin-panel {
+        padding: 22px 20px;
+    }
+
+    .elementskey-admin-widget-card {
+        gap: 12px;
+    }
+
+    .elementskey-admin-footer {
+        justify-content: center;
+        text-align: center;
+    }
+}
+
+/* ---------- Hero actions ---------- */
+.elementskey-admin-hero-actions {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.elementskey-admin-hero-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 18px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.elementskey-admin-hero-btn .dashicons {
+    width: 16px;
+    height: 16px;
+    font-size: 16px;
+}
+
+.elementskey-admin-hero-btn:hover {
+    background: rgba(255, 255, 255, 0.26);
+    border-color: rgba(255, 255, 255, 0.5);
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+/* ---------- Panel intro ---------- */
+.elementskey-admin-panel-intro {
+    margin: -8px 0 20px;
+    color: var(--elementskey-muted);
+    font-size: 13.5px;
+    line-height: 1.6;
+}
+
+.elementskey-admin-panel .elementskey-admin-notice {
+    margin: 0 0 18px;
+}
+
+.elementskey-admin-wrap .elementskey-admin-notice.notice-error {
+    border-color: #f3c6c6 !important;
+    border-left-color: #dc2626 !important;
+    box-shadow: none !important;
+}
+
+.elementskey-admin-integration-note {
+    margin: 12px 0 0;
+    color: var(--elementskey-muted);
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+/* ---------- Forms ---------- */
+.elementskey-admin-form-body {
+    display: grid;
+    gap: 18px;
+}
+
+.elementskey-admin-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.elementskey-admin-field > label {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--elementskey-ink);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.elementskey-admin-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid #dbe3ef;
+    border-radius: 10px;
+    background: #ffffff;
+    color: var(--elementskey-ink);
+    font-size: 13.5px;
+    box-shadow: inset 0 1px 2px rgba(16, 42, 92, 0.04);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+select.elementskey-admin-input {
+    height: 42px;
+}
+
+.elementskey-admin-input:focus {
+    outline: none;
+    border-color: var(--elementskey-blue);
+    box-shadow: 0 0 0 3px rgba(47, 111, 224, 0.15);
+}
+
+textarea.elementskey-admin-input {
+    resize: vertical;
+    min-height: 84px;
+}
+
+.elementskey-admin-code {
+    font-family: Consolas, Monaco, "Courier New", monospace;
+    font-size: 12.5px;
+    line-height: 1.55;
+}
+
+.elementskey-admin-field-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.elementskey-admin-field-hint {
+    margin: 0;
+    font-size: 12px;
+    color: var(--elementskey-muted);
+    line-height: 1.5;
+}
+
+.elementskey-admin-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 16px;
+    border: 1px solid #e4eaf3;
+    border-radius: 12px;
+    background: var(--elementskey-surface);
+    cursor: pointer;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.elementskey-admin-check:hover {
+    border-color: #bcd2f2;
+    background: #fbfdff;
+}
+
+.elementskey-admin-check input {
+    margin: 3px 0 0;
+    flex-shrink: 0;
+}
+
+.elementskey-admin-check strong {
+    display: block;
+    font-size: 13px;
+    color: var(--elementskey-ink);
+}
+
+.elementskey-admin-check small {
+    display: block;
+    margin-top: 3px;
+    font-size: 11.5px;
+    color: var(--elementskey-muted);
+    line-height: 1.45;
+}
+
+.elementskey-admin-cancel-link {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--elementskey-muted);
+    text-decoration: none;
+}
+
+.elementskey-admin-cancel-link:hover {
+    color: var(--elementskey-blue);
+}
+
+.elementskey-admin-status + .elementskey-admin-form {
+    margin-top: 14px;
+}
+
+/* ---------- Tables ---------- */
+.elementskey-admin-table-wrap {
+    overflow-x: auto;
+    border: 1px solid #e4eaf3;
+    border-radius: 14px;
+}
+
+.elementskey-admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    font-size: 13px;
+}
+
+.elementskey-admin-table th {
+    padding: 12px 16px;
+    text-align: left;
+    background: #f6f9fd;
+    border-bottom: 1px solid #e4eaf3;
+    color: var(--elementskey-muted);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.elementskey-admin-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #eef2f8;
+    color: #304868;
+    vertical-align: top;
+    line-height: 1.55;
+}
+
+.elementskey-admin-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.elementskey-admin-table tbody tr:hover td {
+    background: #fbfdff;
+}
+
+.elementskey-admin-cell-nowrap {
+    white-space: nowrap;
+    color: var(--elementskey-muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.elementskey-admin-cell-meta {
+    margin-top: 5px;
+    font-size: 12.5px;
+}
+
+.elementskey-admin-table-actions {
+    white-space: nowrap;
+}
+
+.elementskey-admin-table-actions form {
+    display: inline;
+    margin: 0 0 0 6px;
+}
+
+.elementskey-admin-link {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--elementskey-blue);
+    font-size: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.elementskey-admin-link:hover {
+    text-decoration: underline;
+}
+
+.elementskey-admin-link-danger {
+    color: #dc2626;
+}
+
+/* ---------- Status pills ---------- */
+.elementskey-admin-status {
+    display: inline-flex;
+    align-items: center;
+    margin: 6px 6px 0 0;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    line-height: 1.6;
+}
+
+.elementskey-admin-status.is-success {
+    background: #e7f8ef;
+    color: #15803d;
+}
+
+.elementskey-admin-status.is-error {
+    background: #fdeaea;
+    color: #b91c1c;
+}
+
+.elementskey-admin-status.is-info {
+    margin-top: 0;
+    background: #e8f1ff;
+    color: #1d4ed8;
+}
+
+.elementskey-admin-status.is-muted {
+    margin-top: 0;
+    background: #eef1f6;
+    color: var(--elementskey-muted);
+}
+
+/* ---------- Submission field list ---------- */
+.elementskey-admin-field-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 9px;
+}
+
+.elementskey-admin-field-list li {
+    padding-left: 10px;
+    border-left: 2px solid #e4eaf3;
+}
+
+.elementskey-admin-field-label {
+    display: block;
+    margin-bottom: 2px;
+    color: var(--elementskey-muted);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.elementskey-admin-field-value {
+    color: #304868;
+    font-size: 13px;
+}
+
+/* ---------- Empty state ---------- */
+.elementskey-admin-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 42px 20px;
+    border: 1px dashed #cdd9ec;
+    border-radius: 14px;
+    background: var(--elementskey-surface);
+    text-align: center;
+}
+
+.elementskey-admin-empty .dashicons {
+    width: 44px;
+    height: 44px;
+    margin-bottom: 12px;
+    font-size: 44px;
+    color: #b6c6de;
+}
+
+.elementskey-admin-empty strong {
+    font-size: 16px;
+    color: var(--elementskey-ink);
+}
+
+.elementskey-admin-empty p {
+    margin: 6px 0 0;
+    max-width: 420px;
+    color: var(--elementskey-muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* ---------- Pagination ---------- */
+.elementskey-admin-pagination {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 6px;
+    margin-top: 18px;
+}
+
+.elementskey-admin-pagination .page-numbers {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 34px;
+    height: 34px;
+    padding: 0 10px;
+    border: 1px solid #e4eaf3;
+    border-radius: 9px;
+    background: #ffffff;
+    color: var(--elementskey-ink);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.elementskey-admin-pagination .page-numbers:hover {
+    border-color: #bcd2f2;
+    color: var(--elementskey-blue);
+}
+
+.elementskey-admin-pagination .page-numbers.current {
+    border-color: transparent;
+    background: linear-gradient(135deg, var(--elementskey-navy-2), #2f6fe0);
+    color: #ffffff;
+}
+
+.elementskey-admin-pagination .page-numbers.dots {
+    border-color: transparent;
+    background: transparent;
+}
+
+/* ---------- Condition chips ---------- */
+.elementskey-admin-condition-group {
+    margin-bottom: 16px;
+}
+
+.elementskey-admin-condition-group:last-child {
+    margin-bottom: 0;
+}
+
+.elementskey-admin-condition-title {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--elementskey-muted);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.elementskey-admin-chip-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.elementskey-admin-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 8px;
+    border: 1px solid #e4eaf3;
+    border-radius: 7px;
+    background: #f1f5fb;
+    color: #28476f;
+    font-family: Consolas, Monaco, "Courier New", monospace;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+@media (max-width: 782px) {
+    .elementskey-admin-field-row {
+        grid-template-columns: 1fr;
+    }
+
+    .elementskey-admin-hero-actions {
+        width: 100%;
+    }
+}
